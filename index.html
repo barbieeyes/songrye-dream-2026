@@ -129,7 +129,7 @@ p{margin:0}
 .ktl{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
 .ktl span{font-size:11.5px;color:var(--soft);border-left:3px solid var(--c);padding:2px 8px;background:rgba(255,255,255,.03);border-radius:0 6px 6px 0}
 .ktl b{color:var(--c);margin-right:4px}
-@media (max-width:860px){.gnote{font-size:11px;max-width:72%;padding:6px 9px}.mentor4 div{font-size:12px}}
+@media (max-width:860px){.gnote{display:none}.page.gis .gmap{min-height:240px}.mentor4 div{font-size:12px}}
 
 .page.gis{display:flex;flex-direction:column;gap:8px}
 .page.gis .h2{margin-bottom:0}
@@ -837,7 +837,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
   <h2 class="h2">따로 또 같이,<br>광합성 지도</h2>
   <div class="gchips" data-for="eco"><button data-v="school"><i style="background:#4FAE62"></i>같이 · 송례중 교정</button><button data-v="all"><i style="background:#FFB547"></i>따로 · 각자의 동네</button></div>
   <div class="gmap" id="mapEco"><div class="gnote">식물을 찍으면 AI가 종을 찾고, 그 순간의 <b>일사량·PAR</b>로 광합성 속도와 <b>탄소 고정 잠재량</b>을 계산합니다.</div><div class="gstatus" id="stEco">지도를 불러오는 중…</div></div>
-  <p class="lead" style="font-size:13.5px;margin:0">교정에서는 송그린 학생들과 함께, 퇴근길과 동네에서는 선생님 각자가 기록했습니다. 사람이 심은 식물(초록)과 저절로 자란 식물(주황)로 나누니, <b>도시가 고른 초록과 스스로 들어온 초록</b>이 지도 위에서 갈렸습니다.</p>
+  <div class="gq" style="grid-template-columns:132px 1fr"><div class="gthumbs"><img src="assets/g_ecomap_school.jpg" alt="에코쌤즈 앱 지도: 학교 교정 기록" data-zoom><img src="assets/g_ecomap_all.jpg" alt="에코쌤즈 앱 지도: 선생님들의 동네" data-zoom></div><p class="lead" style="font-size:13.5px;margin:0;font-size:12.5px">교정에서는 송그린 학생들과 함께, 퇴근길과 동네에서는 선생님 각자가 기록했습니다. 사람이 심은 식물(초록)과 저절로 자란 식물(주황)로 나누니, <b>도시가 고른 초록과 스스로 들어온 초록</b>이 지도 위에서 갈렸습니다.</p></div>
 </article>
 
 <article class="page L" data-id="c1" data-chap="A" data-rub="out" data-col="lime" style="--accent:#7CE38B">
