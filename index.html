@@ -137,6 +137,14 @@ p{margin:0}
 @media (max-width:860px){.pipe4{grid-template-columns:1fr 1fr}.gq2{grid-template-columns:72px 1fr}.gq2 img{width:72px;height:100px}}
 
 .plants3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.plants3 figure{margin:0}.plants3 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}.plants3 figcaption{font-size:11.5px;color:var(--mute);margin-top:4px;line-height:1.35}.plants3 b{display:block;color:#fff;font-size:13px}
+.vp{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000}.vp video{border:0!important;border-radius:0!important}
+.vpbig{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;border:0;background:rgba(3,6,15,.62);color:#fff;font-size:22px;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(4px);transition:opacity .2s;padding:0}
+.vpbig::before{content:'';border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;margin-left:5px}
+.vp.on .vpbig{opacity:0}.vp.on:hover .vpbig,.vp.on.tap .vpbig{opacity:1}.vp.on .vpbig::before{border:0;margin:0;width:16px;height:20px;border-left:5px solid #fff;border-right:5px solid #fff;box-sizing:border-box}
+.vpbar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:8px;padding:6px 8px;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.vpbar button{border:0;background:none;color:#fff;font-size:13px;cursor:pointer;padding:2px 4px;line-height:1}
+.vpt{flex:1;height:4px;border-radius:3px;background:rgba(255,255,255,.28);cursor:pointer;position:relative}.vpt i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--cy,#4fd8ff);border-radius:3px}
+.vptime{font:11px ui-monospace,monospace;color:#dfe8ff;min-width:34px;text-align:right}
 .confvid{margin:8px 0 10px}.confvid video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#000}.confvid figcaption{font-size:11.5px;color:var(--mute);margin-top:4px}
 .gshot img{max-height:38vh}
 .gshot{margin:8px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#f2f4f2}
@@ -902,7 +910,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page R" data-id="g4" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><span>에코쌤즈 · 교사 공동체</span><b>A · 광합성 지도</b></div>
   <h2 class="h2">숲에서 멀어질수록,<br>녹지는 ‘심은 식물’로만</h2>
-  <figure class="confvid"><video src="assets/eco_demo.mp4" poster="assets/eco_demo_still.jpg" controls playsinline muted preload="none" aria-label="에코쌤즈 앱 시연 영상"></video><figcaption>에코쌤즈 앱 시연 · 학교 식물 지도 → 동네 비교 → 교정 진단 → CO₂ 실측 → QR 이름표</figcaption></figure>
+  <figure class="confvid"><video src="assets/eco_demo.mp4" poster="assets/eco_demo_still.jpg" playsinline muted preload="none" aria-label="에코쌤즈 앱 시연 영상"></video><figcaption>에코쌤즈 앱 시연 · 학교 식물 지도 → 동네 비교 → 교정 진단 → CO₂ 실측 → QR 이름표</figcaption></figure>
   <div class="ecorow">
     <figure><img src="assets/eco_s3_school.jpg" alt="에코쌤즈 앱 교정 진단 화면" data-zoom><figcaption>교정 진단</figcaption></figure>
     <figure><img src="assets/eco_c_zelkova.jpg" alt="에코쌤즈 앱 QR 식물 이름표 화면" data-zoom><figcaption>QR 식물 이름표</figcaption></figure>
@@ -939,7 +947,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page L" data-id="cs1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><b>A · 컬러풀 스쿨 · 국립생물자원관과 함께</b><span>6월 → 10월</span></div>
   <h2 class="h2">자생식물로 가꾼<br>수분매개자 정원</h2>
-  <figure class="confvid"><video src="assets/colorful_intro.mp4" poster="assets/colorful_intro_poster.jpg" controls playsinline preload="none" aria-label="컬러풀 스쿨 자생식물 관찰일지 소개 영상"></video><figcaption>컬러풀 스쿨 자생식물 관찰일지 · 3분 40초</figcaption></figure>
+  <figure class="confvid"><video src="assets/colorful_intro.mp4" poster="assets/colorful_intro_poster.jpg" playsinline preload="none" aria-label="컬러풀 스쿨 자생식물 관찰일지 소개 영상"></video><figcaption>컬러풀 스쿨 자생식물 관찰일지 · 3분 40초</figcaption></figure>
   <p class="lead" style="font-size:14px">줄어드는 꽃가루받이 곤충을 위해, 우리 땅의 자생식물로 학교 화단에 정원을 만들고 직접 관찰하고 기록했습니다.</p>
   <div class="plants3">
     <figure><img src="assets/cs_bee.jpg" alt="꿀풀" data-zoom><figcaption><b>꿀풀</b>5~8월 · 초여름 꿀벌의 밥상</figcaption></figure>
@@ -1030,10 +1038,10 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 
 <article class="page R" data-id="s4" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
   <div class="run"><b>M · 컨퍼런스</b><span>10.14 – 10.17</span></div>
-  <h2 class="h2">마을에 문을 연 나흘,<br>사이언스·에코 컨퍼런스</h2>
-  <figure class="confvid"><video src="assets/conf_trailer.mp4" poster="assets/conf_trailer_poster.jpg" controls playsinline preload="none" aria-label="사이언스·에코 컨퍼런스 예고 영상"></video><figcaption>컨퍼런스 예고 영상 · 1분 6초</figcaption></figure>
+  <h2 class="h2">담장을 넘은<br>K-STEM Science&amp;Eco Conference</h2>
+  <figure class="confvid"><video src="assets/conf_trailer.mp4" poster="assets/conf_trailer_poster.jpg" playsinline preload="none" aria-label="사이언스·에코 컨퍼런스 예고 영상"></video><figcaption>컨퍼런스 예고 영상 · 1분 6초</figcaption></figure>
   
-  <div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;align-items:start"><div class="illus" style="--tilt:-1.5deg;margin-top:0"><img src="assets/conf_poster.jpg" alt="2026 송례 STEP-IN 주니어 사이언스·에코 컨퍼런스 포스터"></div><div class="days4" style="grid-template-columns:1fr;margin-top:0">
+  <div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;align-items:start"><div class="illus" style="--tilt:-1.5deg;margin-top:0"><img src="assets/conf_poster2.jpg" alt="2026 송례 STEP-IN 사이언스·에코 컨퍼런스 홍보 포스터" data-zoom></div><div class="days4" style="grid-template-columns:1fr;margin-top:0">
     <div style="--dc:var(--d1)"><span>DAY 1 · INSIGHT</span><b>만나다</b><p>오케스트라 공연과 과학드림의 진로 토크콘서트</p></div>
     <div style="--dc:var(--d2)"><span>DAY 2 · ARCHIVE</span><b>기록하다</b><p>가을 하늘·구름 사진전, 자원순환과 녹색일자리</p></div>
     <div style="--dc:var(--d3)"><span>DAY 3 · ACTION</span><b>실천하다</b><p>위례 습지 생물다양성 사진전, UN SDGs 포럼</p></div>
@@ -1044,7 +1052,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page L" data-id="day1" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
   <div class="run"><b>DAY 1 · INSIGHT · 만나다</b><span>10.14 · 과학드림 토크콘서트</span></div>
   <h2 class="h2">과학을 ‘전하는 직업’을<br>처음 만난 날</h2>
-  <figure class="confvid"><video src="assets/conf_sciencedream.mp4" poster="assets/conf_sciencedream_poster.jpg" controls playsinline preload="none" aria-label="과학드림 토크콘서트 소개 영상"></video><figcaption>과학드림 소개 영상 · 강연 전 상영</figcaption></figure>
+  <figure class="confvid"><video src="assets/conf_sciencedream.mp4" poster="assets/conf_sciencedream_poster.jpg" playsinline preload="none" aria-label="과학드림 토크콘서트 소개 영상"></video><figcaption>과학드림 소개 영상 · 강연 전 상영</figcaption></figure>
   <p class="lead" style="font-size:14px">구독자 115만의 과학 크리에이터 과학드림이 시청각실을 찾았습니다. “잎은 몇 개일까?” 질문 하나에 손이 일제히 올라갔고, 강연은 과학을 즐기고 알리는 진로 이야기로 이어졌습니다. 인근 초등학생도 함께했습니다.</p>
   <div class="phs" style="--n:2"><figure><img src="assets/d_h2_m_dream_talk_hands.jpg" alt="질문에 손을 든 학생들" data-zoom><figcaption>“잎은 몇 개일까?”</figcaption></figure><figure><img src="assets/d_dream_talk.jpg" alt="토크콘서트를 듣는 학생들" data-zoom><figcaption>시청각실을 가득 채운 객석</figcaption></figure></div>
 </article>
@@ -1238,7 +1246,7 @@ addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeEl
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();next()}
   if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();prev()}
   if(e.key==='Home'){goId('cover')}if(e.key==='f'||e.key==='F')fs()});
-let sx0=null,sy0=null;book.addEventListener('pointerdown',e=>{if(e.target.closest('input,select,button,canvas,video,a,svg .node,.leaflet-container'))return;sx0=e.clientX;sy0=e.clientY});
+let sx0=null,sy0=null;book.addEventListener('pointerdown',e=>{if(e.target.closest('input,select,button,canvas,video,.vp,a,svg .node,.leaflet-container'))return;sx0=e.clientX;sy0=e.clientY});
 book.addEventListener('pointerup',e=>{if(sx0==null)return;const dx=e.clientX-sx0,dy=e.clientY-sy0;sx0=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.4){dx<0?next():prev()}});
 function fs(){try{if(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});else document.exitFullscreen()}catch(_){}}
 $('#fsBtn').onclick=fs;
@@ -1308,6 +1316,27 @@ $$('.plan').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();openPl
 $('#vClose').onclick=closePlan;$('#vCopy').onclick=async()=>{const b=$('#vCopy');try{await navigator.clipboard.writeText(PLAN_TXT[vi]);b.textContent='복사됨 ✓'}catch(_){b.textContent='복사 안 됨: 이미지를 참고해 주세요'}setTimeout(()=>b.textContent='글 복사',2200)};$('#vPrev').onclick=()=>openPlan(vi-1);$('#vNext').onclick=()=>openPlan(vi+1);
 $('#viewer').addEventListener('click',e=>{if(e.target.id==='viewer'||e.target.id==='vScroll')closePlan()});
 addEventListener('keydown',e=>{if($('#viewer').hidden)return;e.stopImmediatePropagation();if(e.key==='Escape')closePlan();if(e.key==='ArrowRight')openPlan(vi+1);if(e.key==='ArrowLeft')openPlan(vi-1)},true);
+
+
+/* ===== custom video player (no native controls: iOS breaks them inside zoomed pages) ===== */
+const fmtT=t=>{t=Math.max(0,t|0);return (t/60|0)+':'+String(t%60).padStart(2,'0')};
+$$('.confvid video').forEach(v=>{v.removeAttribute('controls');const w=document.createElement('div');w.className='vp';v.before(w);w.append(v);
+  w.insertAdjacentHTML('beforeend','<button class="vpbig" aria-label="재생/일시정지"></button><div class="vpbar"><button class="vpm" aria-label="소리">🔊</button><div class="vpt"><i></i></div><span class="vptime">0:00</span><button class="vpf" aria-label="전체 화면">⛶</button></div>');
+  if(v.muted)w.querySelector('.vpm').textContent='🔇';
+  const tog=()=>{if(v.paused){ALLV.forEach(o=>{if(o!==v)o.pause()});const r=v.play();r&&r.catch&&r.catch(()=>{})}else v.pause()};
+  w.querySelector('.vpbig').onclick=e=>{e.stopPropagation();tog()};
+  v.addEventListener('click',e=>{e.stopPropagation();if(w.classList.contains('on')&&!w.classList.contains('tap')){w.classList.add('tap');clearTimeout(w._t);w._t=setTimeout(()=>w.classList.remove('tap'),1800)}else tog()});
+  v.addEventListener('play',()=>w.classList.add('on'));v.addEventListener('pause',()=>w.classList.remove('on','tap'));v.addEventListener('ended',()=>w.classList.remove('on'));
+  const bar=w.querySelector('.vpt i'),tm=w.querySelector('.vptime');
+  v.addEventListener('timeupdate',()=>{if(v.duration){bar.style.width=(v.currentTime/v.duration*100)+'%';tm.textContent=fmtT(v.duration-v.currentTime)}});
+  v.addEventListener('loadedmetadata',()=>tm.textContent=fmtT(v.duration));
+  w.querySelector('.vpt').onclick=e=>{e.stopPropagation();const r=e.currentTarget.getBoundingClientRect();if(!v.duration){v.preload='metadata';v.load();return}v.currentTime=(e.clientX-r.left)/r.width*v.duration};
+  w.querySelector('.vpm').onclick=e=>{e.stopPropagation();v.muted=!v.muted;e.currentTarget.textContent=v.muted?'🔇':'🔊'};
+  w.querySelector('.vpf').onclick=e=>{e.stopPropagation();if(v.webkitEnterFullscreen&&!w.requestFullscreen){v.webkitEnterFullscreen();if(v.paused)tog();return}(w.requestFullscreen?w.requestFullscreen():v.webkitEnterFullscreen&&v.webkitEnterFullscreen())};
+});
+/* stop any video whose page is no longer on screen (pages get detached on flip, and detached videos keep playing) */
+const ALLV=$$('video');
+setInterval(()=>{const vis=(single?[linear[idx]]:cur()).filter(Boolean);ALLV.forEach(v=>{if(v.paused||document.fullscreenElement||v.webkitDisplayingFullscreen)return;const pg=v.closest('.page');if(!pg||!vis.includes(pg))v.pause()})},300);
 
 /* ===== cover trailer ===== */
 setInterval(()=>{const c=document.getElementById('coverVid');if(!c)return;const vis=(single?[linear[idx]]:cur()).some(x=>x&&x.dataset.id==='cover');if(!vis&&!c.paused)c.pause()},500);
