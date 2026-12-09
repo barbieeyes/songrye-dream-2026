@@ -77,7 +77,7 @@ p{margin:0}
 .page.L .folio{left:34px}.page.R .folio{right:34px}
 #book.single .page .folio{right:34px;left:auto}
 .page .run{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.16em;color:var(--mute);text-transform:uppercase}
-.page .run b{color:var(--accent);font-weight:600}
+.page .run b{color:var(--accent);font-weight:600;white-space:nowrap}.page .run{gap:12px}.page .run>:last-child{text-align:right}@media (max-width:860px){.page .run{letter-spacing:.08em}}
 .page.hl{box-shadow:inset 0 0 0 2px var(--amber)}
 .store{display:none}
 .corner{position:absolute;right:0;bottom:0;width:46px;height:46px;z-index:9;border:0;background:linear-gradient(135deg,transparent 50%,rgba(79,216,255,.35) 50%);border-radius:0 0 14px 0;opacity:.7}
@@ -145,7 +145,15 @@ p{margin:0}
 .vpbar button{border:0;background:none;color:#fff;font-size:13px;cursor:pointer;padding:2px 4px;line-height:1}
 .vpt{flex:1;height:4px;border-radius:3px;background:rgba(255,255,255,.28);cursor:pointer;position:relative}.vpt i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--cy,#4fd8ff);border-radius:3px}
 .vptime{font:11px ui-monospace,monospace;color:#dfe8ff;min-width:34px;text-align:right}
-.cleft{display:flex;flex-direction:column}.cbanner{margin:14px 0 0;flex:1;display:flex;flex-direction:column;min-height:120px}.cbanner img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}.cbanner figcaption{font-size:10.5px;color:var(--mute);margin-top:4px}
+.crow{display:grid;grid-template-columns:.62fr 1.38fr;gap:12px;align-items:center;margin-top:4px}.crow .cbanner{margin:0}#book:not(.single) .page[data-id=s4] .confvid{width:74%;margin:8px auto 8px}#book:not(.single) .page[data-id=s4] .crow{grid-template-columns:.5fr 1.5fr}#book:not(.single) .page[data-id=s4] .cbanner img{aspect-ratio:16/9;object-fit:cover;object-position:50% 30%}#book:not(.single) .page[data-id=s4] .days4{grid-template-columns:repeat(4,1fr)}.cbanner{margin:14px 0 0;flex:1;display:flex;flex-direction:column;min-height:120px}.cbanner img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}.cbanner figcaption{font-size:10.5px;color:var(--mute);margin-top:4px}
+.dtl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px}.dtl li{display:grid;grid-template-columns:46px 1fr;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:rgba(14,24,48,.55)}.dtl time{font-family:var(--f-mono);font-size:11px;color:var(--accent);padding-top:2px}.dtl b{color:#fff;font-size:14px}.dtl p{font-size:12.5px;color:var(--soft);margin:2px 0 0;line-height:1.5}
+.fgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:12px;align-items:start;margin-top:10px}.fposter{margin:0}.fposter img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;cursor:zoom-in}
+.fsteps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px}.fsteps li{display:flex;align-items:center;gap:8px;font-size:13px;color:#fff;padding:7px 10px;border-radius:10px;background:rgba(255,181,71,.1);border:1px solid rgba(255,181,71,.35)}.fsteps b{width:20px;height:20px;border-radius:50%;background:var(--accent);color:#0b1224;font-size:11px;display:grid;place-items:center;flex:none}
+.nations{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.nations p{margin:0;font-size:12px;color:#fff;font-weight:600;padding:7px 10px;border-radius:9px;border:1px solid var(--line);background:rgba(14,24,48,.55)}.nations i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:6px}.nations span{display:block;font-weight:400;color:var(--soft);font-size:11.5px;margin-top:2px}
+.tallph{margin:0}.tallph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;border:1px solid var(--line);display:block;cursor:zoom-in}.tallph figcaption{font-size:11px;color:var(--mute);margin-top:4px}
+.jump{justify-self:start;border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:999px;padding:7px 14px;font-size:12.5px;cursor:pointer;font-family:inherit}
+.cstat{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(14,24,48,.55)}.cstat .meta{font-family:var(--f-mono);font-size:10.5px;color:var(--accent);margin:0 0 8px}.bars{display:grid;gap:5px}.bars p{display:grid;grid-template-columns:46px 1fr 28px;align-items:center;gap:8px;margin:0;font-size:11px;color:var(--soft)}.bars span{font-family:var(--f-mono);font-size:10px}.bars i{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--accent),#ffd79a);width:calc(var(--w)/88*100%)}.bars b{color:#fff;font-size:12px;text-align:right}
+.extbtn.sm{padding:5px 11px;font-size:12px;white-space:nowrap}.extbtn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:8px 16px;border-radius:999px;background:var(--accent);color:#0b1224!important;font-weight:700;font-size:13px;text-decoration:none!important}
 .confvid{margin:8px 0 10px}.confvid video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#000}.confvid figcaption{font-size:11.5px;color:var(--mute);margin-top:4px}
 .gshot img{max-height:38vh}
 .gshot{margin:8px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#f2f4f2}
@@ -326,8 +334,28 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 .days4 p{font-size:12.5px;color:var(--soft)}
 .gh-img{border-radius:12px;overflow:hidden;border:1px solid var(--line);position:relative}
 .gh-img img{width:100%;aspect-ratio:16/7;object-fit:cover}
-#rmap{width:100%;height:auto;display:block}
-#rmap text{font-family:var(--f-body);font-size:15px;fill:#DDE8FF}
+#rmap{width:100%;height:auto;display:block;overflow:visible}
+.rp-h{margin-top:6px}.rp-h em{font-style:normal;background:linear-gradient(90deg,#7CE38B,#4FD8FF 40%,#A99BFF 70%,#FFB547);-webkit-background-clip:text;background-clip:text;color:transparent}
+.page.rp{display:flex;flex-direction:column}.page.rp>*{flex:none}.page.rp .rp-stage{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}.rp-stage{margin:4px -6px 0;position:relative}#book:not(.single) .page.rp #rmap{height:100%;width:auto;max-width:100%}#book.single .page.rp .rp-stage{flex:none}#book.single .page.rp{overflow-y:auto}#book.single .page.rp .rp-h{font-size:26px}@media (max-width:520px){.csep{display:block;height:0;overflow:hidden}}
+#book:not(.single) .page.rp .rp-h{font-size:24px}#book:not(.single) .page.rp .rp-legend{grid-template-columns:repeat(4,1fr);gap:5px}#book:not(.single) .page.rp .rp-legend p{font-size:10.5px;padding:5px 7px;line-height:1.35}#book:not(.single) .page.rp .rp-legend b{font-size:11.5px}#book:not(.single) .page.rp .rp-end{margin-top:8px;padding-top:10px;display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:4px 14px}#book:not(.single) .page.rp .rp-quote{font-size:15px;grid-row:span 2}#book:not(.single) .page.rp .rp-dream{margin:0;gap:6px}#book:not(.single) .page.rp .rp-dream i{width:28px;height:28px;font-size:13px}#book:not(.single) .page.rp .rp-sign{margin:0;font-size:9.5px;text-align:center}#book:not(.single) .page.rp .rp-stage{margin:0 -20px}
+#rmap .rp-lb{font-family:var(--f-body);font-size:21px;font-weight:600;fill:#EEF4FF;paint-order:stroke;stroke:#07101f;stroke-width:5px;stroke-linejoin:round}#rmap .rp-lb.big{font-size:26px;fill:#FFD38A}
+#rmap .rp-rn{font-family:var(--f-mono);font-size:15px;letter-spacing:.2em;opacity:.8}
+#rmap .rp-me{font-family:var(--f-display);font-size:26px;fill:#fff}
+.rp-wave{transform-origin:320px 320px;animation:rpwave 6s cubic-bezier(.2,.6,.3,1) infinite;animation-delay:var(--d);opacity:0}
+@keyframes rpwave{0%{transform:scale(1);opacity:.7;stroke-width:3}100%{transform:scale(6.4);opacity:0;stroke-width:.5}}
+.rp-core{animation:rpcore 3s ease-in-out infinite}@keyframes rpcore{50%{stroke-width:6}}
+.page.play .rp-ring{animation:rpring 1s ease both;animation-delay:var(--d)}@keyframes rpring{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}.rp-ring{transform-origin:320px 320px}
+.page.play .rp-rn{animation:rpfade .8s ease both;animation-delay:var(--d)}@keyframes rpfade{from{opacity:0}}
+.page.play .rp-line{animation:rpline .9s ease-out forwards;animation-delay:var(--d)}@keyframes rpline{to{stroke-dashoffset:0}}
+.rp-node{transform-box:fill-box;transform-origin:center}.page.play .rp-node{animation:rpnode .7s cubic-bezier(.3,1.6,.5,1) both;animation-delay:var(--d)}@keyframes rpnode{from{opacity:0;transform:scale(.3)}}
+.rp-legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}.rp-legend p{margin:0;font-size:12px;color:var(--soft);padding:7px 10px;border-radius:10px;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:color-mix(in srgb,var(--c) 9%,transparent);line-height:1.45}.rp-legend b{display:block;color:var(--c);font-size:13px}
+.rp-end{margin-top:14px;text-align:center;padding:18px 12px 6px;border-top:1px solid var(--line);position:relative}
+.rp-quote{font-family:var(--f-display);font-size:20px;line-height:1.55;color:#fff;margin:0}.rp-quote b{font-weight:400;background:linear-gradient(90deg,#FFB547,#FFE3A8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rp-dream{display:flex;justify-content:center;gap:10px;margin-top:14px}.rp-dream i{font-style:normal;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-display);font-size:18px;color:#07101f;background:var(--c);box-shadow:0 0 18px -2px var(--c)}
+.page.play .rp-dream i{animation:rpdot .6s cubic-bezier(.3,1.6,.5,1) both}.page.play .rp-dream i:nth-child(1){animation-delay:3.2s}.page.play .rp-dream i:nth-child(2){animation-delay:3.35s}.page.play .rp-dream i:nth-child(3){animation-delay:3.5s}.page.play .rp-dream i:nth-child(4){animation-delay:3.65s}.page.play .rp-dream i:nth-child(5){animation-delay:3.8s}@keyframes rpdot{from{opacity:0;transform:translateY(10px) scale(.5)}}
+.page.play .rp-quote{animation:rpfade 1.2s ease 2.6s both}
+.rp-sign{font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--mute);margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){.rp-wave{display:none}.page.play *{animation:none!important}.rp-line{stroke-dashoffset:0}}
 #ladder{width:100%;height:auto;max-height:36vh}
 .recap{display:grid;gap:8px;margin-top:10px}
 .recap div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--sc) 45%,transparent)}
@@ -387,7 +415,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 .opener{overflow:hidden}
 .opener .art{position:absolute;right:-6%;bottom:-4%;width:66%;opacity:.22;pointer-events:none;stroke:var(--accent);fill:none;stroke-width:1.2}
 .opener > *:not(.art){position:relative}
-.qrbox{display:flex;gap:12px;align-items:center;margin-top:12px;padding:12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.page[data-chap=appendix]{overflow-y:auto}.qrbox{display:flex;gap:12px;align-items:center;margin-top:12px;padding:12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
 .qrbox .qr{width:92px;height:92px;flex:0 0 auto;background:#fff;border-radius:8px;padding:6px}
 .qrbox .qr canvas,.qrbox .qr img{width:100%!important;height:100%!important}
 .qrbox b{display:block;font-size:14px}
@@ -432,7 +460,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 
 .trainhero{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
 .trainhero div{text-align:center;padding:14px 8px;border-radius:14px;border:1px solid rgba(154,168,255,.5);background:linear-gradient(160deg,rgba(154,168,255,.18),transparent)}
-.trainhero b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(28px,4.6vh,40px);color:#fff;line-height:1.1}
+.trainhero b{display:block;font-family:var(--f-display);font-weight:400;font-size:clamp(22px,min(4.6vh,6.4vw),40px);white-space:nowrap;color:#fff;line-height:1.1}
 .trainhero span{font-size:12.5px;color:var(--soft)}
 .tcats{display:grid;gap:8px;margin-top:12px}
 .tcats div{padding:10px 12px;border-radius:10px;border-left:4px solid var(--cc);background:rgba(255,255,255,.03)}
@@ -558,7 +586,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page R cover" data-id="cover" data-chap="cover">
   <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><g fill="none"><circle cx="100" cy="100" r="20" stroke="#36C9B4" stroke-opacity=".5"><animate attributeName="r" values="18;24;18" dur="5s" repeatCount="indefinite"/></circle><circle cx="100" cy="100" r="40" stroke="#4FB8FF" stroke-opacity=".3"/><circle cx="100" cy="100" r="62" stroke="#9AA8FF" stroke-opacity=".22"/><circle cx="100" cy="100" r="84" stroke="#FFB547" stroke-opacity=".16"/></g></svg>
   <div style="position:relative">
-    <p class="mono" style="color:var(--cyan)">2026 서울형 과학탐구 선도학교 · 송례중학교</p>
+    <p class="mono" style="color:var(--cyan)"><span style="white-space:nowrap">2026 서울형 과학탐구 선도학교</span><span class="csep"> · </span><span style="white-space:nowrap">송례중학교</span></p>
     <h1 class="dream"><span style="color:#36C9B4">D</span><span style="color:#4FB8FF">R</span><span style="color:#9AA8FF">E</span><span style="color:#7CE38B">A</span><span style="color:#FFB547">M</span></h1>
     <p style="font-family:var(--f-display);font-size:clamp(26px,4.4vh,40px);margin:4px 0 6px"><span class="silver">담장 없는 탐구</span></p>
     <p class="en">INQUIRY WITHOUT WALLS</p>
@@ -572,7 +600,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 
 <article class="page L" data-id="prologue" data-chap="prologue" data-rub="plan" data-col="amber" style="--accent:var(--amber)">
   <div class="run"><b>PROLOGUE</b><span class="badge">기획</span></div>
-  <h2 class="h2">DREAM,<br>담장을 허문 다섯 갈래의 길</h2>
+  <h2 class="h2">DREAM,<br>담장을 허문<br>다섯 갈래의 길</h2>
   <p class="lead" style="font-size:14px">송례중은 과학탐구 선도학교 운영 방향을 DREAM 다섯 가지로 세우고, 네 가지 추진 과제로 실천했습니다.</p>
   <p class="kicker" style="margin-top:14px">네 가지 추진 과제</p>
   <div class="why" style="margin-top:4px">
@@ -836,7 +864,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 </article>
 
 <article class="page L" data-id="s2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
-  <div class="run"><b>A · 지역 연계 · 진로</b><span>7.11 · K-STEM 송례과학챌린지</span></div>
+  <div class="run"><b>A · 지역 연계</b><span>7.11 · K-STEM 송례과학챌린지</span></div>
   <h2 class="h2">과학 선생님을<br>꿈꾸게 된 첫날</h2>
   <div class="phs" style="--n:2"><figure class=""><img src="assets/p_robot.jpg" alt="장애물 회피 자동차 만들기" data-zoom><figcaption>장애물 회피 자동차 만들기</figcaption></figure><figure class=""><img src="assets/v_48_5.jpg" alt="예고편 장면" data-zoom></figure></div>
   <p class="lead" style="font-size:14px">지역 초등학교와 손잡고 송례초·위례별초 6학년 16명을 중학교 과학실로 초대했습니다. 수업을 이끈 것은 송례중 학생 40명. 중학생에게는 처음으로 <b>가르치는 사람</b>의 자리에 서 본 날, 초등학생에게는 중학교 과학을 미리 만난 날이었습니다.</p>
@@ -865,7 +893,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 </article>
 
 <article class="page L gis" data-id="g1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
-  <div class="run"><b>A · 물새풀 · 국립생태원 대상</b><span>장지천·창곡천 GIS</span></div>
+  <div class="run"><b>A · 물새풀</b><span>장지천·창곡천 GIS · 국립생태원 대상</span></div>
   <h2 class="h2">지켜야 할 습지는<br>가까이에 있었다</h2>
   <figure class="gfill light"><img src="assets/g_biomap_map.jpg" alt="비오로그 앱의 GIS 지도: 장지천·창곡천 생물 기록 위치" data-zoom><figcaption>비오로그 GIS 지도 · 학생이 찍은 자리마다 핀이 꽂혔습니다</figcaption></figure>
   <div class="gq2"><img src="assets/g_poster.jpg" alt="국립생태원 탐구대회 발표 포스터" data-zoom>
@@ -934,7 +962,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 
 <article class="page R" data-id="sg2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><span>5월 → 10월 · 서울여대 AIESEC in SWU</span><b>A · 세계로</b></div>
-  <h2 class="h2">대학생 멘토와 함께,<br>동네의 고민을 세계의 언어로</h2>
+  <h2 class="h2">대학생 멘토와 함께,<br>동네의 고민을<br>세계의 언어로</h2>
   <div class="phs" style="--n:2"><figure><img src="assets/p_s01_20.jpg" alt="송례 UN SDGs 환경 포럼 모의유엔" data-zoom><figcaption>10.16 송례 UN SDGs 환경 포럼</figcaption></figure><figure><img src="assets/h2_m_modelun_flags.jpg" alt="모의유엔 대표단 국기" data-zoom onerror="this.closest('figure').remove()"><figcaption>10개국 대표단</figcaption></figure></div>
   <div class="mentor3">
     <div><small>FIRST</small><b>센다이 프레임워크 &amp; 골든벨</b>재난 위험을 줄이는 국제 약속을 퀴즈로</div>
@@ -1039,14 +1067,16 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page R" data-id="s4" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
   <div class="run"><b>M · 컨퍼런스</b><span>10.14 – 10.17</span></div>
   <h2 class="h2">담장을 넘은<br>K-STEM Science&amp;Eco Conference</h2>
+  <a class="extbtn" href="https://songrye-conf-2026.vercel.app/" target="_blank" rel="noopener">컨퍼런스 사이트 바로가기 ↗</a>
   <figure class="confvid"><video src="assets/conf_trailer.mp4" poster="assets/conf_trailer_poster.jpg" playsinline preload="none" aria-label="사이언스·에코 컨퍼런스 예고 영상"></video><figcaption>컨퍼런스 예고 영상 · 1분 6초</figcaption></figure>
   
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch"><div class="cleft"><div class="illus" style="--tilt:-1.5deg;margin-top:0"><img src="assets/conf_poster2.jpg" alt="2026 송례 STEP-IN 사이언스·에코 컨퍼런스 홍보 포스터" data-zoom></div><figure class="cbanner"><img src="assets/conf_banner_full.jpg" alt="교문에 걸린 2026 K-STEM STEP-IN 과학&amp;환경 컨퍼런스 현수막" data-zoom><figcaption>교문에 걸린 컨퍼런스 현수막</figcaption></figure></div><div class="days4" style="grid-template-columns:1fr;margin-top:0">
+  <div class="crow"><div class="illus" style="--tilt:-1.5deg;margin-top:0"><img src="assets/conf_poster2.jpg" alt="2026 송례 STEP-IN 사이언스·에코 컨퍼런스 홍보 포스터" data-zoom></div><figure class="cbanner"><img src="assets/conf_banner_full.jpg" alt="교문에 걸린 2026 K-STEM STEP-IN 과학&amp;환경 컨퍼런스 현수막" data-zoom><figcaption>교문에 걸린 컨퍼런스 현수막</figcaption></figure></div>
+  <div class="days4">
     <div style="--dc:var(--d1)"><span>DAY 1 · INSIGHT</span><b>만나다</b><p>오케스트라 공연과 과학드림의 진로 토크콘서트</p></div>
-    <div style="--dc:var(--d2)"><span>DAY 2 · ARCHIVE</span><b>기록하다</b><p>가을 하늘·구름 사진전, 자원순환과 녹색일자리</p></div>
-    <div style="--dc:var(--d3)"><span>DAY 3 · ACTION</span><b>실천하다</b><p>위례 습지 생물다양성 사진전, UN SDGs 포럼</p></div>
-    <div style="--dc:var(--d4)"><span>DAY 4 · SYMPOSIUM</span><b>공유하다</b><p>학생·영재교육원 연구 발표와 체험랩, 학부모와 이웃 초등학생에게 공개</p></div>
-  </div></div>
+    <div style="--dc:var(--d2)"><span>DAY 2 · ARCHIVE</span><b>기록하다</b><p>알쓸신과 퀴즈, 가을하늘·구름 낙서 공모전, 자원순환교육</p></div>
+    <div style="--dc:var(--d3)"><span>DAY 3 · ACTION</span><b>실천하다</b><p>10개국 대표단의 UN SDGs 환경 포럼, 하천 생물다양성 사진전</p></div>
+    <div style="--dc:var(--d4)"><span>DAY 4 · SYMPOSIUM</span><b>공유하다</b><p>연구 발표와 체험랩, 학부모와 이웃 초등학생에게 공개</p></div>
+  </div>
 </article>
 
 <article class="page L" data-id="day1" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
@@ -1058,12 +1088,53 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 </article>
 
 <article class="page R" data-id="day2" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
-  <div class="run"><span>10.15 · 10.16</span><b>DAY 2 기록하다 · DAY 3 실천하다</b></div>
-  <h2 class="h2">하늘을 기록하고,<br>동네를 세계에 묻다</h2>
-  <div class="phs" style="--n:2"><figure><img src="assets/d_sky_exhibit.jpg" alt="가을하늘 사진전" data-zoom><figcaption>가을하늘 사진공모전</figcaption></figure><figure><img src="assets/d_cloud_board.jpg" alt="구름 낙서 공모전 전시" data-zoom><figcaption>구름 낙서 공모전</figcaption></figure></div>
-  <div class="stack" style="margin-top:10px">
-    <div class="card"><p class="meta">DAY 2 · ARCHIVE</p><h3>가을 하늘의 블루</h3><p>하늘·구름 사진전과 구름 낙서 공모전, 드림스쿨 자원순환교육과 녹색일자리 탐색이 이어졌습니다.</p></div>
-    <div class="card"><p class="meta">DAY 3 · ACTION</p><h3>위례 습지 사진전 · UN SDGs 포럼</h3><p>하천에서 만난 생물을 하천 옆에 걸고, 대학생 멘토단과 10개국 대표단이 되어 결의안을 만들었습니다.</p></div>
+  <div class="run"><span>10.15 목 · 로비·공감교실</span><b>DAY 2 · ARCHIVE 기록하다</b></div>
+  <h2 class="h2">전교생이 하늘을<br>올려다본 하루</h2>
+  <p class="note" style="margin-top:4px">AI·Digital Eco Archive 「가을 하늘의 블루 콘체르토」</p>
+  <div class="phs" style="--n:2"><figure><img src="assets/d2_sky_wall.jpg" alt="로비를 채운 가을하늘 사진전을 둘러보는 학생들" data-zoom><figcaption>로비를 채운 가을하늘 사진전</figcaption></figure><figure><img src="assets/d2_postcard.jpg" alt="출품작으로 만든 하늘 엽서" data-zoom><figcaption>출품작은 엽서가 되어 다시 학생 손으로</figcaption></figure></div>
+  <ol class="dtl">
+    <li><time>08:10</time><div><b>알쓸신과 퀴즈</b><p>하늘은 왜 파란색일까? 구름은 어떻게 생길까? 대기·기상 퀴즈 패널 10종을 등굣길에 풀었습니다.</p></div></li>
+    <li><time>종일</time><div><b>가을하늘 사진공모전</b><p>학생들이 찍은 하늘로 대기환경과 기후변화의 현장을 기록했습니다.</p></div></li>
+    <li><time>종일</time><div><b>구름 낙서 공모전</b><p>직접 찍은 구름 사진 위에 상상을 그린 디지털 드로잉 작품을 걸었습니다.</p></div></li>
+    <li><time>16:00</time><div><b>드림스쿨 자원순환교육</b><p>버려지는 자원이 다시 순환하는 길을 배우고, 환경을 지키는 일자리(Green Job)를 탐색했습니다.</p></div></li>
+  </ol>
+  <div class="phs" style="--n:2;margin-top:8px"><figure><img src="assets/d_cloud_board.jpg" alt="구름 낙서 공모전 게시판" data-zoom><figcaption>구름 낙서 공모전 게시판</figcaption></figure><figure><img src="assets/d_recycle.jpg" alt="공감교실의 드림스쿨 자원순환교육" data-zoom><figcaption>공감교실 · 드림스쿨 자원순환교육</figcaption></figure></div>
+</article>
+
+<article class="page L" data-id="day3" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
+  <div class="run"><span>10.16 금 · 15:30 공감교실</span><b>DAY 3 · ACTION 실천하다</b></div>
+  <h2 class="h2">10개국 대표단이 된 날,<br>송례 UN SDGs 환경 포럼</h2>
+  <div class="fgrid">
+    <figure class="fposter"><img src="assets/d3_forum_poster.jpg" alt="송례 UN SDGs 환경 포럼 안내 포스터" data-zoom></figure>
+    <div>
+      <p class="lead" style="font-size:14px;margin:0">서울여대 기후·환경동아리 대학생 멘토단과 함께, 학생들이 나라를 하나씩 맡아 기후 위기 대응을 토론했습니다.</p>
+      <ol class="fsteps"><li><b>1</b>국가 대표단 기조연설</li><li><b>2</b>참관단 토론·의견 수렴</li><li><b>3</b>10대 공동 결의안 채택</li></ol>
+    </div>
+  </div>
+  <div class="nations">
+    <p><i style="--c:#E8A33D"></i>아프리카<span>케냐 · 남아프리카공화국</span></p>
+    <p><i style="--c:#E5534B"></i>아시아<span>중국 · 일본 · 인도</span></p>
+    <p><i style="--c:#4FB3E8"></i>아메리카<span>미국 · 브라질</span></p>
+    <p><i style="--c:#8C7BEA"></i>유럽<span>독일 · 덴마크 · 스웨덴</span></p>
+  </div>
+  <div class="phs" style="--n:2;margin-top:10px"><figure><img src="assets/d3_mun.jpg" alt="각국 대표단 자리에 앉아 토론하는 학생들" data-zoom><figcaption>대표단 자리에 앉은 학생들</figcaption></figure><figure><img src="assets/h2_m_modelun_flags.jpg" alt="10개국 국기와 명패" data-zoom><figcaption>나라별로 의견을 정리하는 대표단</figcaption></figure></div>
+  <p class="note" style="margin-top:8px">결과 · 지구를 위한 10가지 공동 결의안</p>
+</article>
+
+<article class="page R" data-id="day3b" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
+  <div class="run"><span>10.16 금 · 중정</span><b>DAY 3 · 생물다양성 사진전</b></div>
+  <h2 class="h2">하천에서 만난 생물을<br>마을에 걸다</h2>
+  <div class="g2" style="align-items:start;gap:12px">
+    <figure class="tallph"><img src="assets/d3_gallery.jpg" alt="하천 옆 난간에 걸린 생물다양성 사진" data-zoom><figcaption>하천 옆 난간에 건 생물다양성 사진</figcaption></figure>
+    <div class="stack" style="gap:10px">
+      <div class="card"><p class="meta">위례 습지 · 장지천 · 창곡천</p><h3>1년 탐사의 기록을 전시로</h3><p>장지천·창곡천에서 만난 생물 사진을 걸었습니다. 주민과 학부모도 우리 동네 하천에 무엇이 사는지 함께 보았습니다.</p></div>
+      <div class="card"><p class="meta">함께 전시한 탐구</p><p style="color:#fff;font-weight:600">위례 인공하천의 계절별 수위 변화와 남한산성 유입수가 생물다양성에 미치는 영향</p></div>
+      <button class="jump" data-go="g1">비오로그 GIS 지도 보기 →</button>
+    </div>
+  </div>
+  <div class="cstat">
+    <p class="meta">사전 신청 · 학생 117명 + 학부모 25명 = 142명</p>
+    <div class="bars"><p><span>DAY 1</span><i style="--w:88"></i><b>88</b></p><p><span>DAY 2</span><i style="--w:34"></i><b>34</b></p><p><span>DAY 3</span><i style="--w:40"></i><b>40</b></p><p><span>DAY 4</span><i style="--w:77"></i><b>77</b></p></div>
   </div>
 </article>
 
@@ -1085,8 +1156,8 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
   </div>
   <figure class="shot" style="--tilt:-.6deg"><div class="frame"><div class="chrome"><i></i><i></i><i></i></div><img src="assets/confadmin.jpg" alt="신청 현황판 · 신청자 이름은 가림"></div><figcaption><span class="evi">실제 운영 화면</span>신청 현황판 · 신청자 이름은 가림</figcaption></figure>
   <div class="g2" style="margin-top:12px">
-    <div class="qrbox"><div class="qr" data-qr="https://barbieeyes.github.io/2026conference/"></div><div><b>컨퍼런스 홈페이지</b><a href="https://barbieeyes.github.io/2026conference/" target="_blank" rel="noopener">예고편과 일정</a></div></div>
-    <div class="qrbox"><div class="qr" data-qr="https://songrye-conf-2026.vercel.app/"></div><div><b>참가 신청 페이지</b><a href="https://songrye-conf-2026.vercel.app/" target="_blank" rel="noopener">프로그램 안내</a></div></div>
+    <div class="qrbox"><div class="qr"><img src="assets/qr_confhome.png" alt="컨퍼런스 홈페이지 QR 코드"></div><div><b>컨퍼런스 홈페이지</b><a href="https://barbieeyes.github.io/2026conference/" target="_blank" rel="noopener">예고편과 일정</a></div></div>
+    <div class="qrbox"><div class="qr"><img src="assets/qr_confreg.png" alt="컨퍼런스 참가 신청 페이지 QR 코드"></div><div><b>참가 신청 페이지</b><a class="extbtn sm" href="https://songrye-conf-2026.vercel.app/" target="_blank" rel="noopener">바로가기 ↗</a></div></div>
   </div>
 </article>
 
@@ -1102,10 +1173,21 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
   <div class="phs mag" style="--n:2;margin-top:12px"><figure class=""><img src="assets/mag_b.jpg" alt="6월호 · 지능형 과학실 OPEN" data-zoom><figcaption>6월호 · 지능형 과학실 OPEN</figcaption></figure><figure class=""><img src="assets/mag_a.jpg" alt="9월호 · 졸업생 특강·서울대 투어" data-zoom><figcaption>9월호 · 졸업생 특강·서울대 투어</figcaption></figure></div>
 </article>
 
-<article class="page R" data-id="s5" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
+<article class="page R rp" data-id="s5" data-chap="M" data-rub="opt3" data-col="amber" style="--accent:#FFB547">
   <div class="run"><span>송례에서 이어진 곳들</span><b>RIPPLE</b></div>
-  <svg id="rmap" viewBox="-130 0 860 600" role="img" aria-label="송례중학교를 중심으로 이웃, 도시, 한반도, 지구로 이어진 기관과 장소"></svg>
-  <div class="changed"><span class="kicker">그래서 달라진 것</span><p>교정에서 던진 질문이 이웃을 지나, 도시와 한반도를 건너, 지구의 의제에 닿았습니다. 여섯 살 아이부터 대학생까지, 이 물결에 함께한 사람의 나이에도 담장은 없었습니다.</p></div>
+  <h2 class="h2 rp-h">교정에서 던진 질문 하나가<br><em>지구에 닿기까지</em></h2>
+  <div class="rp-stage"><svg id="rmap" viewBox="-40 -20 720 680" role="img" aria-label="송례중학교를 중심으로 이웃, 도시, 한반도, 지구로 이어진 기관과 장소"></svg></div>
+  <div class="rp-legend">
+    <p style="--c:#7CE38B"><b>이웃</b>여섯 살 아이, 초등학생, 학부모, 우리 하천</p>
+    <p style="--c:#4FD8FF"><b>도시</b>영재교육원과 두 대학</p>
+    <p style="--c:#A99BFF"><b>한반도</b>과학관, 바다, 숲, 씨앗 금고</p>
+    <p style="--c:#FFB547"><b>지구</b>UN 지속가능발전목표</p>
+  </div>
+  <div class="rp-end">
+    <p class="rp-quote">여섯 살 아이부터 대학생까지,<br>이 물결에 함께한 사람의 나이에도<br><b>담장은 없었습니다.</b></p>
+    <div class="rp-dream"><i style="--c:#36C9B4">D</i><i style="--c:#4FB8FF">R</i><i style="--c:#9AA8FF">E</i><i style="--c:#7CE38B">A</i><i style="--c:#FFB547">M</i></div>
+    <p class="rp-sign">담장 없는 탐구는 계속됩니다 · 송례중학교</p>
+  </div>
 </article>
 
 <article class="page L" data-id="appendix" data-chap="appendix" data-rub="opt3" data-col="amber" style="--accent:#C9B98A">
@@ -1189,8 +1271,8 @@ function size(){const sw=innerWidth,sh=innerHeight-56-58-24;single=sw<860;
 function mount(slot,p){slot.innerHTML='';if(p){slot.append(p);if(p.scrollTop)p.scrollTop=0}}
 const cornerF=el('button',{class:'corner','aria-label':'다음 쪽으로 넘기기'}),cornerB=el('button',{class:'corner back','aria-label':'이전 쪽으로 넘기기'});
 cornerF.onclick=()=>next();cornerB.onclick=()=>prev();
-pages.forEach(pg=>{if(pg.classList.contains('gis')||pg.dataset.chap==='appendix'||pg.dataset.chap==='qna'||pg.classList.contains('inner')||pg.classList.contains('cover')||pg.classList.contains('opener'))return;const w=document.createElement('div');w.className='fit';while(pg.firstChild)w.append(pg.firstChild);pg.append(w)});
-function fitPage(pg){const w=pg.querySelector(':scope > .fit');if(!w||!pg.clientHeight)return;w.style.zoom=1;const cs=getComputedStyle(pg);const avail=pg.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const lim=avail*.96;let z=1;for(let k=0;k<4;k++){const h=w.getBoundingClientRect().height/(window.__bz||1);if(h<=lim+1)break;z=Math.max(.45,z*lim/h);w.style.zoom=z.toFixed(3)}}
+pages.forEach(pg=>{if(pg.classList.contains('gis')||pg.classList.contains('rp')||pg.dataset.chap==='appendix'||pg.dataset.chap==='qna'||pg.classList.contains('inner')||pg.classList.contains('cover')||pg.classList.contains('opener'))return;const w=document.createElement('div');w.className='fit';while(pg.firstChild)w.append(pg.firstChild);pg.append(w)});
+function fitPage(pg){const w=pg.querySelector(':scope > .fit');if(!w||!pg.clientHeight)return;w.style.zoom=1;const cs=getComputedStyle(pg);const avail=pg.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);const lim=avail*.97;const H=z=>{w.style.zoom=z.toFixed(3);return w.getBoundingClientRect().height/(window.__bz||1)};if(H(1)<=lim+1){w.style.zoom=1;return}let lo=.4,hi=1;for(let k=0;k<8;k++){const m=(lo+hi)/2;if(H(m)<=lim)lo=m;else hi=m}w.style.zoom=lo.toFixed(3)}
 function fitVisible(){setTimeout(()=>{(single?[...track.children].filter(p=>Math.abs(linear.indexOf(p)-idx)<=1):cur()).forEach(p=>p&&fitPage(p))},350);requestAnimationFrame(()=>{(single?[...track.children].filter(p=>Math.abs(linear.indexOf(p)-idx)<=1):cur()).forEach(p=>p&&fitPage(p))})}
 addEventListener('load',fitVisible);document.fonts&&document.fonts.ready.then(fitVisible);document.querySelectorAll('.page img').forEach(im=>im.addEventListener('load',fitVisible));
 const track=el('div',{id:'track'});track.hidden=true;book.append(track);
@@ -1259,15 +1341,20 @@ const passport=$('#passport');[['D','#36C9B4'],['R','#4FB8FF'],['E','#9AA8FF'],[
 function stamp(ch){const i=passIds.indexOf(ch);if(i<0||stamped.has(i))return;stamped.add(i);passport.children[i+1].classList.add('on')}
 
 /* ripple map (no numbers) */
-{const R=[0,95,165,225,280],rcs=['','#7CE38B','#7CE38B','#B8E68B','#FFB547'];let sh='';
-const nodes=[[1,-70,'위례새솔어린이집'],[1,15,'송례초 · 위례별초'],[1,105,'학부모 · 이웃'],[1,195,'위례 하천 · 대모산'],[2,-30,'강동송파영재교육원'],[2,60,'서울여자대학교'],[2,150,'서울대학교'],[3,-125,'국립중앙과학관'],[3,20,'강원대 해양과학교육원'],[3,200,'별새꽃돌과학관'],[3,110,'백두대간 시드볼트'],[4,-40,'UN SDGs']];
-for(let i=4;i>=1;i--)sh+=`<circle cx="300" cy="300" r="${R[i]}" fill="none" stroke="${rcs[i]}" stroke-opacity="${.2+.1*(4-i)}" stroke-dasharray="${i===4?'3 6':'none'}"><animate attributeName="r" values="${R[i]-4};${R[i]+4};${R[i]-4}" dur="${5+i}s" repeatCount="indefinite"/></circle>`;
-['','이웃','도시','한반도','지구'].forEach((t,i)=>{if(i)sh+=`<text x="300" y="${300-R[i]+17}" text-anchor="middle" style="font-size:13px;fill:#8FA3C4;font-family:IBM Plex Mono">${t}</text>`});
-sh+=`<circle cx="300" cy="300" r="42" fill="rgba(124,227,139,.15)" stroke="#7CE38B" stroke-width="2"/><text x="300" y="306" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#fff">송례</text>`;
-nodes.forEach(([r,a])=>{const t=a*Math.PI/180,x=300+R[r]*Math.cos(t),y=300+R[r]*Math.sin(t);sh+=`<line x1="300" y1="300" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${rcs[r]}" stroke-opacity=".25"/>`});
-nodes.forEach(([r,a,n],i)=>{const t=a*Math.PI/180,x=300+R[r]*Math.cos(t),y=300+R[r]*Math.sin(t);const an=Math.cos(t)>.3?'start':Math.cos(t)<-.3?'end':'middle';const tx=x+(an==='start'?14:an==='end'?-14:0),ty=y+(an==='middle'?(Math.sin(t)>0?26:-16):5);
-  sh+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="16" fill="${rcs[r]}" fill-opacity=".14"><animate attributeName="r" values="11;19;11" dur="3s" begin="${i*.25}s" repeatCount="indefinite"/></circle><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="8" fill="${rcs[r]}" stroke="#fff" stroke-width="1.5"/><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${an}">${n}</text>`});
-$('#rmap').innerHTML=sh}
+{const C=320,R=[0,100,172,240,305],rc=['','#7CE38B','#4FD8FF','#A99BFF','#FFB547'],rn=['','이웃','도시','한반도','지구'];let sh='<defs><radialGradient id="rpg"><stop offset="0" stop-color="#7CE38B" stop-opacity=".55"/><stop offset="1" stop-color="#7CE38B" stop-opacity="0"/></radialGradient><filter id="rpglow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="5"/></filter></defs>';
+const nodes=[[1,-98,'위례새솔어린이집'],[1,-8,'송례초 · 위례별초'],[1,82,'학부모 · 이웃'],[1,172,'장지천 · 대모산'],
+ [2,-42,'강동송파영재교육원'],[2,22,'서울여자대학교'],[2,138,'서울대학교'],
+ [3,-150,'국립중앙과학관'],[3,-80,'국립생태원'],[3,58,'강원대 해양과학교육원'],[3,112,'백두대간 시드볼트'],[3,190,'별새꽃돌과학관'],
+ [4,-58,'UN SDGs']];
+for(let i=1;i<=4;i++)sh+=`<circle class="rp-ring" style="--d:${i*.35}s" cx="${C}" cy="${C}" r="${R[i]}" fill="none" stroke="${rc[i]}" stroke-opacity=".35" stroke-dasharray="${i===4?'2 7':'1 0'}"/>`;
+for(let k=0;k<3;k++)sh+=`<circle class="rp-wave" style="--d:${k*2}s" cx="${C}" cy="${C}" r="50" fill="none" stroke="#7CE38B" stroke-width="2"/>`;
+if(0)for(let i=1;i<=4;i++)sh+=`<text class="rp-rn" style="--d:${i*.35}s" x="${C}" y="${C-R[i]-8}" text-anchor="middle" fill="${rc[i]}">${rn[i]}</text>`;
+nodes.forEach(([r,a],i)=>{const t=a*Math.PI/180,x=C+R[r]*Math.cos(t),y=C+R[r]*Math.sin(t),L=R[r]-46;sh+=`<line class="rp-line" style="--d:${.4+r*.55+i*.05}s;--L:${L}" x1="${(C+46*Math.cos(t)).toFixed(1)}" y1="${(C+46*Math.sin(t)).toFixed(1)}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="${rc[r]}" stroke-opacity=".55" stroke-width="1.6" stroke-dasharray="${L}" stroke-dashoffset="${L}"/>`});
+sh+=`<circle cx="${C}" cy="${C}" r="80" fill="url(#rpg)"/><circle class="rp-core" cx="${C}" cy="${C}" r="46" fill="#0b1a14" stroke="#7CE38B" stroke-width="3"/><text x="${C}" y="${C+9}" text-anchor="middle" class="rp-me">송례</text>`;
+nodes.forEach(([r,a,n],i)=>{const t=a*Math.PI/180,x=C+R[r]*Math.cos(t),y=C+R[r]*Math.sin(t),c=Math.cos(t),s2=Math.sin(t);const an=c>.35?'start':c<-.35?'end':'middle';const tx=x+(an==='start'?16:an==='end'?-16:0),ty=y+(an==='middle'?(s2>0?34:-20):7);const d=(.7+r*.55+i*.05).toFixed(2);const big=r===4;
+  sh+=`<g class="rp-node" style="--d:${d}s"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${big?20:14}" fill="${rc[r]}" opacity=".45" filter="url(#rpglow)"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${big?11:8}" fill="${rc[r]}" stroke="#fff" stroke-width="2"/><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${an}" class="rp-lb${big?' big':''}">${n}</text></g>`});
+$('#rmap').innerHTML=sh;
+setInterval(()=>{const pg=$('.page[data-id="s5"]');if(!pg)return;const vis=(single?[linear[idx]]:cur()).includes(pg);pg.classList.toggle('play',vis)},250);}
 
 
 
