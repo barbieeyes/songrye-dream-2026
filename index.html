@@ -100,6 +100,42 @@ p{margin:0}
 .card .meta{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;color:var(--accent);margin-bottom:6px}
 .card p{color:var(--soft);font-size:14px}
 .stack{display:grid;gap:12px}
+.dz{display:grid;gap:8px;margin-top:8px}
+.dzi{border:1px solid var(--line);border-radius:12px;padding:9px 12px;background:rgba(255,255,255,.03)}
+.dzn{font-size:12px;color:var(--soft);margin-top:5px;line-height:1.45}
+.vs{display:grid;gap:5px;margin-top:4px}
+.vs div{display:grid;grid-template-columns:1fr 34px 1.1fr 34px;align-items:center;gap:6px;font-size:11.5px;color:var(--soft)}
+.vs b{color:#fff;font-size:13px}.vs em{font-style:normal;color:#fff;font-weight:700;font-size:12px}
+.vs i{display:block;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--c,#9DB4FF) var(--w),rgba(255,255,255,.08) var(--w))}
+.stk{display:flex;height:22px;border-radius:7px;overflow:hidden;margin-top:5px;font-size:11px;font-style:normal}
+.stk i{flex:var(--f);background:var(--c);color:#08160c;font-style:normal;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+.ec2{display:flex;align-items:center;gap:8px;margin-top:5px;font-size:12px;color:var(--soft)}
+.ec2 b{color:#fff;font-size:15px}.ec2 i{flex:1;height:10px;border-radius:5px;background:linear-gradient(90deg,#5AA9E6,#FFB547,#FF7A6B)}
+.ecorow{display:grid;grid-template-columns:.62fr .62fr 1.5fr;gap:7px;align-items:stretch}
+.ecorow figure{margin:0;display:flex;flex-direction:column}
+.ecorow img{width:100%;height:130px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.ecorow .wide img{object-fit:contain}
+.ecorow figcaption{font-size:11px;color:var(--mute);margin-top:3px;line-height:1.3}
+
+.gfill{flex:1 1 0;min-height:140px;margin:6px 0 0;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.gfill>img{flex:1 1 0;min-height:0;width:100%;object-fit:contain;cursor:zoom-in}
+.gfill.light{background:#fff}
+.gfill figcaption{font-size:11.5px;color:var(--mute);background:var(--paper);padding:5px 9px}
+.gq2{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center}
+.gq2 img{width:86px;height:118px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
+.gq2 ol{margin:0;padding-left:17px;font-size:12.5px;color:var(--soft);line-height:1.45;display:grid;gap:4px}
+.gq2 b{display:block;color:#fff;font-size:13px}
+.phones4{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;border:0;overflow:visible}
+.phones4 figure{margin:0;display:flex;flex-direction:column;min-height:0}
+.phones4 img{flex:1 1 0;min-height:0;width:100%;object-fit:contain;object-position:top;cursor:zoom-in}
+.phones4 figcaption{font-size:11px;color:var(--mute);text-align:center;margin-top:3px}
+.pipe4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pipe4 div{border:1px solid var(--line);border-radius:10px;padding:7px 6px;text-align:center;font-size:11.5px;color:var(--soft);line-height:1.35;background:rgba(255,255,255,.03);display:flex;flex-direction:column;justify-content:center}
+.pipe4 b{color:#fff;font-size:12.5px}
+.page.gis .apicard{flex:0 0 auto;min-height:0;font-size:11px}
+@media (max-width:860px){.pipe4{grid-template-columns:1fr 1fr}.gq2{grid-template-columns:72px 1fr}.gq2 img{width:72px;height:100px}}
+
+.plants3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.plants3 figure{margin:0}.plants3 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;border:1px solid var(--line);cursor:zoom-in}.plants3 figcaption{font-size:11.5px;color:var(--mute);margin-top:4px;line-height:1.35}.plants3 b{display:block;color:#fff;font-size:13px}
 .confvid{margin:8px 0 10px}.confvid video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;border:1px solid var(--line);background:#000}.confvid figcaption{font-size:11.5px;color:var(--mute);margin-top:4px}
 .gshot img{max-height:38vh}
 .gshot{margin:8px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#f2f4f2}
@@ -819,46 +855,59 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
   <div class="card" style="margin-top:12px"><p class="meta">세계로 · 10월 · UN SDGs 청소년 에코 포럼</p><p>위례의 하천과 습지에서 시작한 질문을 들고, 서울여대 기후·환경동아리 대학생들과 국제 환경 의제를 토론했습니다.</p></div>
 </article>
 
-<article class="page L" data-id="g1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+<article class="page L gis" data-id="g1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><b>A · 물새풀 · 국립생태원 대상</b><span>장지천·창곡천 GIS</span></div>
   <h2 class="h2">지켜야 할 습지는<br>가까이에 있었다</h2>
-  <figure class="gshot"><img src="assets/g_biomap_map.jpg" alt="비오로그 앱의 GIS 지도: 장지천·창곡천 생물 기록 위치" data-zoom><figcaption>비오로그 GIS 지도 · 학생이 찍은 자리마다 핀이 꽂혔습니다</figcaption></figure>
-  <div class="gq"><img src="assets/g_poster.jpg" alt="국립생태원 탐구대회 발표 포스터" data-zoom>
-    <ol><li><b>어떤 생물이 어디에 사는가</b> 직접 만든 AI·GPS 앱으로 찍은 자리가 지도가 되었습니다.</li><li><b>상류에서 도심으로 오며 물은 어떻게 달라지나</b> 구간마다 수위·수질을 함께 남겼습니다.</li><li><b>떠올린 하천과 실제 하천은 같은가</b> 친구들은 새를 떠올렸지만, 지도에 쌓인 건 대부분 식물이었습니다.</li></ol></div>
+  <figure class="gfill light"><img src="assets/g_biomap_map.jpg" alt="비오로그 앱의 GIS 지도: 장지천·창곡천 생물 기록 위치" data-zoom><figcaption>비오로그 GIS 지도 · 학생이 찍은 자리마다 핀이 꽂혔습니다</figcaption></figure>
+  <div class="gq2"><img src="assets/g_poster.jpg" alt="국립생태원 탐구대회 발표 포스터" data-zoom>
+    <ol><li><b>어떤 생물이 어디에 사는가</b>직접 만든 AI·GPS 앱으로 찍은 자리가 지도가 되었습니다.</li><li><b>물은 도심으로 오며 어떻게 달라지나</b>구간마다 수위·수질을 함께 남겼습니다.</li><li><b>떠올린 하천과 실제 하천은 같은가</b>친구들은 새를 떠올렸지만, 지도에 쌓인 건 대부분 식물이었습니다.</li></ol></div>
 </article>
 
-<article class="page R" data-id="g2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+<article class="page R gis" data-id="g2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><span>비오로그 · AI 종 동정</span><b>A · 지도</b></div>
   <h2 class="h2">사진 한 장이<br>지도 위 기록이 되기까지</h2>
-  <div class="phones">
+  <div class="gfill phones4">
     <figure><img src="assets/g_ph_bio1.jpg" alt="사진 찍고 AI로 종 찾기 화면" data-zoom><figcaption>① AI로 종 찾기</figcaption></figure>
     <figure><img src="assets/g_ph_bio2.jpg" alt="수위·수질 입력 화면" data-zoom><figcaption>② 수위·수질</figcaption></figure>
     <figure><img src="assets/g_ph_bioreal_log.jpg" alt="팀 관찰 일지 화면" data-zoom><figcaption>③ 팀 일지</figcaption></figure>
     <figure><img src="assets/g_ph_bioreal_dex.jpg" alt="우리 팀 도감 화면" data-zoom><figcaption>④ 하천 도감</figcaption></figure>
   </div>
-  <div class="pipe"><div><b>📷 사진</b>현장에서 촬영</div><div><b>🤖 Vision API</b>Claude·Gemini</div><div><b>🧾 응답</b>국명·학명·근거</div><div><b>📍 GPS·날씨</b>지도에 저장</div></div>
+  <div class="pipe4"><div><b>📷 사진</b>현장에서 촬영</div><div><b>🤖 Vision API</b>Claude · Gemini</div><div><b>🧾 응답</b>국명·학명·근거</div><div><b>📍 GPS·날씨</b>지도에 저장</div></div>
   <div class="apicard"><span class="c">// AI에게 보내는 지시 (앱 코드 그대로)</span>
-"위례 장지천/창곡천 습지 현장에서 촬영한 표본입니다. 한국에서 실제 관찰 가능한 종 기준으로 식별하고, JSON으로만 답하세요."
+"위례 장지천/창곡천 습지에서 촬영한 표본입니다. 한국에서 관찰 가능한 종 기준으로 식별하고 JSON으로만 답하세요."
 <span class="c">// 돌아오는 응답</span>
-{ <span class="k">"common_name"</span>: 국명, <span class="k">"scientific_name"</span>: 학명,
-  <span class="k">"confidence"</span>: 높음|보통|낮음, <span class="k">"features"</span>: 식별 근거,
-  <span class="k">"similar"</span>: 혼동 유사종, <span class="k">"indicator"</span>: 수질·환경 지표성 }</div>
+<span class="k">common_name</span> 국명 · <span class="k">scientific_name</span> 학명
+<span class="k">confidence</span> 높음|보통|낮음 · <span class="k">features</span> 식별 근거
+<span class="k">similar</span> 혼동 유사종 · <span class="k">indicator</span> 수질·환경 지표성</div>
 </article>
 
 <article class="page L" data-id="g3" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
-  <div class="run"><b>A · 물·흙·공기</b><span>재고, 찍고, 지도에 올리다</span></div>
-  <h2 class="h2">물과 흙과 공기도<br>기록이 되다</h2>
-  <div class="phs" style="--n:2"><figure><img src="assets/g_h2_sg_water_sample.jpg" alt="하천 물 채취" data-zoom><figcaption>하천 수질 시료</figcaption></figure><figure><img src="assets/g_plankton_net.jpg" alt="습지 플랑크톤 채집" data-zoom><figcaption>습지 플랑크톤</figcaption></figure></div>
-  <div class="ecbar"><p class="meta">창곡천 전기전도도 · 상류에서 하류로</p><div class="ectrack"><span>상류</span><i></i><span>하류</span></div><p class="ecnote">도심을 지날수록 물에 녹은 물질이 늘었습니다.</p></div>
-  <div class="phs" style="--n:2"><figure><img src="assets/g_h2_sg_soil_tester.jpg" alt="토양 측정기" data-zoom><figcaption>흙의 수분·양분</figcaption></figure><figure><img src="assets/g_hi_sensor1.jpg" alt="장지천변 대기 측정" data-zoom><figcaption>장지천 미세먼지 · 3년째</figcaption></figure></div>
+  <div class="run"><b>A · 물새풀 · 탐구 결과</b><span>국립생태원 발표 포스터에서</span></div>
+  <h2 class="h2">데이터가<br>생각을 바꿨다</h2>
+  <div class="phs" style="--n:2"><figure><img src="assets/g_h2_sg_water_sample.jpg" alt="하천 물 채취" data-zoom><figcaption>상·중·하류 수질 시료</figcaption></figure><figure><img src="assets/g_plankton_net.jpg" alt="습지 플랑크톤 채집" data-zoom><figcaption>습지 플랑크톤 채집</figcaption></figure></div>
+  <div class="dz">
+    <div class="dzi"><p class="meta">① 떠올린 하천 vs 실제 하천</p>
+      <div class="vs"><div><span>친구들이 가장 먼저 떠올린 생물</span><b>새</b><i style="--w:54%"></i><em>54%</em></div><div><span>실제로 지도에 쌓인 기록</span><b>식물</b><i style="--w:67%;--c:#7CE38B"></i><em>67%</em></div></div>
+      <p class="dzn">“하천엔 새가 많을 것”이라는 예상과 달리, 걸어 보니 하천의 주인공은 풀과 나무였습니다.</p></div>
+    <div class="dzi"><p class="meta">② 하천의 식물은 어디서 왔을까</p>
+      <div class="stk"><i style="--f:23;--c:#7CE38B">자생 23</i><i style="--f:11;--c:#FFB547">조경 11</i><i style="--f:5;--c:#FF7A6B">귀화 5</i><i style="--f:2;--c:#8FA3C8">기타</i></div>
+      <p class="dzn">신도시 하천에도 저절로 자란 우리 식물이 절반을 넘었습니다.</p></div>
+    <div class="dzi"><p class="meta">③ 물은 도심으로 오며 어떻게 달라질까</p>
+      <div class="ec2"><span>상류 <b>526</b></span><i></i><span>하류 <b>834</b> µS/cm</span></div>
+      <p class="dzn">창곡천 전기전도도. 도심을 지날수록 물에 녹은 물질이 늘었습니다.</p></div>
+  </div>
 </article>
 
 <article class="page R" data-id="g4" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
   <div class="run"><span>에코쌤즈 · 교사 공동체</span><b>A · 광합성 지도</b></div>
-  <h2 class="h2">따로 또 같이,<br>광합성 지도</h2>
-  <div class="phs" style="--n:2"><figure><img src="assets/g_ecomap_school.jpg" alt="에코쌤즈 지도: 송례중 교정의 식물 기록" data-zoom><figcaption>같이 · 송례중 교정</figcaption></figure><figure><img src="assets/g_ecomap_all.jpg" alt="에코쌤즈 지도: 선생님들의 동네 기록" data-zoom><figcaption>따로 · 각자의 동네</figcaption></figure></div>
-  <p class="lead" style="font-size:14px">교정에서는 송그린 학생들과 함께, 퇴근길과 동네에서는 선생님 각자가 식물을 찍었습니다. AI가 종을 찾고, 그 순간의 <b>일사량·PAR</b>로 광합성 속도와 <b>탄소 고정 잠재량</b>을 계산해 지도에 올렸습니다.</p>
-  <div class="changed"><span class="kicker">교사가 먼저 연구자</span><p>선생님들이 먼저 동네를 기록해 보니, 학생들에게 같은 탐구를 건넬 때 무엇이 어려운지 미리 알 수 있었습니다.</p></div>
+  <h2 class="h2">숲에서 멀어질수록,<br>녹지는 ‘심은 식물’로만</h2>
+  <figure class="confvid"><video src="assets/eco_demo.mp4" poster="assets/eco_demo_still.jpg" controls playsinline muted preload="none" aria-label="에코쌤즈 앱 시연 영상"></video><figcaption>에코쌤즈 앱 시연 · 학교 식물 지도 → 동네 비교 → 교정 진단 → CO₂ 실측 → QR 이름표</figcaption></figure>
+  <div class="ecorow">
+    <figure><img src="assets/eco_s3_school.jpg" alt="에코쌤즈 앱 교정 진단 화면" data-zoom><figcaption>교정 진단</figcaption></figure>
+    <figure><img src="assets/eco_c_zelkova.jpg" alt="에코쌤즈 앱 QR 식물 이름표 화면" data-zoom><figcaption>QR 식물 이름표</figcaption></figure>
+    <figure class="wide"><img src="assets/eco_figA.png" alt="지역별 저절로 자란 식물 비율 그래프" data-zoom><figcaption>저절로 자란 식물 비율: 대모산 69% → 위례 51% → 학교 26% → 도심 0%</figcaption></figure>
+  </div>
+  <div class="changed"><span class="kicker">따로 또 같이</span><p>선생님 넷이 각자의 동네(따로)와 학교(같이)를 같은 앱으로 기록하니, 우리 학교가 신도시 조경을 닮았다는 것이 지도와 숫자로 드러났습니다.</p></div>
 </article>
 
 <article class="page L" data-id="sg1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
@@ -884,6 +933,30 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
     <div><small>THIRD</small><b>모의유엔</b>10개국 대표단, 공동 결의안 채택</div>
   </div>
   <blockquote class="sgq">“우리나라 기후 문제만 알았는데, 각 나라 대표가 되어 보니 세계가 함께 풀어야 할 문제라는 걸 알았어요.”<span>송그린 2학년</span></blockquote>
+</article>
+
+<article class="page L" data-id="cs1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+  <div class="run"><b>A · 컬러풀 스쿨 · 국립생물자원관과 함께</b><span>6월 → 10월</span></div>
+  <h2 class="h2">자생식물로 가꾼<br>수분매개자 정원</h2>
+  <figure class="confvid"><video src="assets/colorful_intro.mp4" poster="assets/colorful_intro_poster.jpg" controls playsinline preload="none" aria-label="컬러풀 스쿨 자생식물 관찰일지 소개 영상"></video><figcaption>컬러풀 스쿨 자생식물 관찰일지 · 3분 40초</figcaption></figure>
+  <p class="lead" style="font-size:14px">줄어드는 꽃가루받이 곤충을 위해, 우리 땅의 자생식물로 학교 화단에 정원을 만들고 직접 관찰하고 기록했습니다.</p>
+  <div class="plants3">
+    <figure><img src="assets/cs_bee.jpg" alt="꿀풀" data-zoom><figcaption><b>꿀풀</b>5~8월 · 초여름 꿀벌의 밥상</figcaption></figure>
+    <figure><img src="assets/cs_garden.jpg" alt="층꽃나무가 자라는 정원" data-zoom><figcaption><b>층꽃나무</b>8~9월 · 가을 곤충의 밥상</figcaption></figure>
+    <figure><img src="assets/cs_gujeol.jpg" alt="구절초" data-zoom><figcaption><b>구절초</b>9~10월 · 가을 정원의 마무리</figcaption></figure>
+  </div>
+</article>
+
+<article class="page R" data-id="cs2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+  <div class="run"><span>Learn · Plant · Record</span><b>A · 관찰일지 앱</b></div>
+  <h2 class="h2">배우고, 심고,<br>매일 기록했다</h2>
+  <div class="phones" style="grid-template-columns:repeat(3,1fr)">
+    <figure><img src="assets/cs_app1.jpg" alt="관찰일지 앱 기록 화면" data-zoom><figcaption>① 언제든 기록</figcaption></figure>
+    <figure><img src="assets/cs_app2.jpg" alt="친구 기록 화면" data-zoom><figcaption>② 친구 기록</figcaption></figure>
+    <figure><img src="assets/cs_app3.jpg" alt="누적 데이터 화면" data-zoom><figcaption>③ 누적 데이터</figcaption></figure>
+  </div>
+  <div class="phs" style="--n:2;margin-top:10px"><figure><img src="assets/cs_study.jpg" alt="자생식물 탐구 수업" data-zoom><figcaption>자생식물에 대한 탐구</figcaption></figure><figure><img src="assets/cs_climate.jpg" alt="장지동 미래 기후 탐구" data-zoom><figcaption>장지동 미래 기후 탐구</figcaption></figure></div>
+  <div class="changed"><span class="kicker">꾸준한 기록이 데이터가 되다</span><p>21명이 함께 쓴 관찰일지에는 구절초를 36번 만난 학생도 있었습니다. 정원의 변화가 그대로 우리 정원의 데이터가 되었고, 11월 국립생물자원관 성과공유회에서 발표했습니다.</p></div>
 </article>
 
 <article class="page L" data-id="c1" data-chap="A" data-rub="out" data-col="lime" style="--accent:#7CE38B">
