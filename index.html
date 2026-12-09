@@ -122,6 +122,18 @@ p{margin:0}
 .gfill>img{flex:1 1 0;min-height:0;width:100%;object-fit:contain;cursor:zoom-in}
 .gfill.light{background:#fff}
 .gfill figcaption{font-size:11.5px;color:var(--mute);background:var(--paper);padding:5px 9px}
+.g1map{position:relative;flex:1 1 0;min-height:150px;margin:6px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#e9eef2}
+.g1map::before{content:"";position:absolute;inset:-20px;background:url(assets/g1_map.jpg) center/cover;filter:blur(14px) brightness(.55) saturate(.8)}.g1map img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:zoom-in;filter:drop-shadow(0 0 18px rgba(0,0,0,.5))}
+.g1leg{position:absolute;left:8px;top:8px;display:flex;flex-wrap:wrap;gap:4px;max-width:calc(100% - 16px)}.g1leg span{font-size:10.5px;color:#fff;background:rgba(6,14,30,.72);backdrop-filter:blur(4px);padding:3px 8px 3px 6px;border-radius:999px;display:flex;align-items:center;gap:4px}.g1leg span::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1.5px #fff}
+.g1map figcaption{position:absolute;left:0;right:0;bottom:0;font-size:11px;color:#fff;padding:14px 10px 6px;background:linear-gradient(transparent,rgba(4,10,22,.8))}
+.g1cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px;flex:none}
+.g1cards figure{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(14,24,48,.6);display:flex;flex-direction:column}
+.g1cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
+.g1cards figcaption{padding:7px 8px 8px;font-size:11px;line-height:1.45;color:var(--soft);position:relative}.g1cards i{font-style:normal;position:absolute;top:-13px;left:8px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#07101f;font-weight:700;font-size:12px;display:grid;place-items:center;box-shadow:0 0 0 3px #0b1426}.g1cards b{display:block;color:#fff;font-size:12px;line-height:1.35;margin:6px 0 3px;word-break:keep-all}
+@media (max-width:860px){.g1cards{grid-template-columns:1fr;gap:6px}.g1cards figure{flex-direction:row;align-items:stretch}.g1cards img{width:78px;aspect-ratio:auto;height:auto;min-height:60px;flex:none}.g1cards figcaption{padding:6px 9px 6px 30px;font-size:11px;line-height:1.4}.g1cards i{top:8px;left:6px;width:19px;height:19px;font-size:11px;box-shadow:none}.g1cards b{margin:0 0 1px;font-size:12px}.g1map{min-height:150px}.g1map figcaption{display:none}.g1award span{font-size:10px}.g1award b{font-size:13px}}
+#book:not(.single) .page[data-id=g1]{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr auto;column-gap:12px}#book:not(.single) .page[data-id=g1] .g1map img{object-fit:cover;object-position:45% 50%}#book:not(.single) .page[data-id=g1]>.run,#book:not(.single) .page[data-id=g1]>.h2,#book:not(.single) .page[data-id=g1]>.g1award{grid-column:1/-1}#book:not(.single) .page[data-id=g1] .g1map{grid-column:1;min-height:0;margin-top:6px}#book:not(.single) .page[data-id=g1] .g1cards{grid-column:2;grid-template-columns:1fr;margin-top:6px;gap:7px}#book:not(.single) .page[data-id=g1] .g1cards figure{flex-direction:row}#book:not(.single) .page[data-id=g1] .g1cards img{width:30%;aspect-ratio:auto;height:auto;flex:none}#book:not(.single) .page[data-id=g1] .g1cards figcaption{padding:8px 10px 8px 34px}#book:not(.single) .page[data-id=g1] .g1cards i{top:9px;left:8px;box-shadow:none}#book:not(.single) .page[data-id=g1] .g1cards b{margin-top:0}
+.g1award{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 12px 8px 8px;border-radius:12px;flex:none;background:linear-gradient(90deg,rgba(124,227,139,.18),rgba(255,201,77,.14));border:1px solid rgba(124,227,139,.45)}
+.g1award img{width:38px;height:52px;object-fit:cover;object-position:top;border-radius:5px;cursor:zoom-in;flex:none}.g1award span{display:block;font-size:10.5px;color:var(--soft)}.g1award b{display:block;color:#FFD66B;font-size:14px}.g1award em{font-style:normal;font-size:11px;color:var(--accent)}
 .gq2{display:grid;grid-template-columns:86px 1fr;gap:12px;align-items:center}
 .gq2 img{width:86px;height:118px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line);cursor:zoom-in}
 .gq2 ol{margin:0;padding-left:17px;font-size:12.5px;color:var(--soft);line-height:1.45;display:grid;gap:4px}
@@ -893,11 +905,17 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 </article>
 
 <article class="page L gis" data-id="g1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
-  <div class="run"><b>A · 물새풀</b><span>장지천·창곡천 GIS · 국립생태원 대상</span></div>
+  <div class="run"><b>A · 물새풀</b><span>장지천·창곡천 GIS</span></div>
   <h2 class="h2">지켜야 할 습지는<br>가까이에 있었다</h2>
-  <figure class="gfill light"><img src="assets/g_biomap_map.jpg" alt="비오로그 앱의 GIS 지도: 장지천·창곡천 생물 기록 위치" data-zoom><figcaption>비오로그 GIS 지도 · 학생이 찍은 자리마다 핀이 꽂혔습니다</figcaption></figure>
-  <div class="gq2"><img src="assets/g_poster.jpg" alt="국립생태원 탐구대회 발표 포스터" data-zoom>
-    <ol><li><b>어떤 생물이 어디에 사는가</b>직접 만든 AI·GPS 앱으로 찍은 자리가 지도가 되었습니다.</li><li><b>물은 도심으로 오며 어떻게 달라지나</b>구간마다 수위·수질을 함께 남겼습니다.</li><li><b>떠올린 하천과 실제 하천은 같은가</b>친구들은 새를 떠올렸지만, 지도에 쌓인 건 대부분 식물이었습니다.</li></ol></div>
+  <figure class="g1map"><img src="assets/g1_map.jpg" alt="비오로그 GIS 지도: 장지천·창곡천 생물 기록 위치" data-zoom>
+    <div class="g1leg"><span style="--c:#4A9FE8">물</span><span style="--c:#F0A830">동물</span><span style="--c:#6CC24A">풀</span><span style="--c:#B08850">흙</span><span style="--c:#5BC0C8">인터뷰</span></div>
+    <figcaption>학생이 찍은 자리마다 핀이 꽂혔습니다 · 위례 장지천·창곡천</figcaption></figure>
+  <div class="g1cards">
+    <figure><img src="assets/g1_c1.jpg" alt="비오로그 앱으로 생물을 찍어 AI로 종을 찾는 화면" data-zoom><figcaption><i>1</i><b>어떤 생물이 어디에 사는가</b>직접 만든 AI·GPS 앱으로 찍은 자리가 곧 지도가 되었습니다.</figcaption></figure>
+    <figure><img src="assets/g1_c2.jpg" alt="하천 물을 시험관에 뜨는 학생의 손" data-zoom><figcaption><i>2</i><b>물은 도심으로 오며 어떻게 달라지나</b>구간마다 수위와 수질을 함께 남겼습니다.</figcaption></figure>
+    <figure><img src="assets/g1_c3.jpg" alt="수풀이 우거진 장지천 풍경" data-zoom><figcaption><i>3</i><b>떠올린 하천과 실제 하천은 같은가</b>친구들은 새를 떠올렸지만, 지도에 쌓인 건 대부분 식물이었습니다.</figcaption></figure>
+  </div>
+  <div class="g1award"><img src="assets/g_poster.jpg" alt="국립생태원 탐구대회 발표 포스터" data-zoom><div><span>2026.10.24 · 제10회 국립생태원 생태동아리 탐구대회</span><b>대상 · 기후에너지환경부 장관상</b><em>팀 물새풀 · 송그린</em></div></div>
 </article>
 
 <article class="page R gis" data-id="g2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
