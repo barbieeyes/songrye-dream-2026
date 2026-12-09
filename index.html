@@ -100,6 +100,15 @@ p{margin:0}
 .card .meta{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;color:var(--accent);margin-bottom:6px}
 .card p{color:var(--soft);font-size:14px}
 .stack{display:grid;gap:12px}
+.gstat{display:flex;align-items:baseline;gap:8px;margin:10px 0 2px}
+.gstat b{font-size:clamp(30px,5vh,44px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1}
+.gstat span{font-size:13px;color:var(--soft)}
+.gbar{margin-top:8px}
+.gbar .lb{display:flex;justify-content:space-between;font-size:12px;color:var(--soft)}
+.gbar .tr{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:4px;background:rgba(255,255,255,.08)}
+.gtip{margin-top:12px}
+.gbar .tr i{display:block;height:100%}
+
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .lead{color:var(--soft);font-size:15px;line-height:1.7}
 .note{font-size:12px;color:var(--mute)}
@@ -717,6 +726,29 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
     <div><i>나라</i><p><b>백두대간 글로벌 시드볼트</b><span>정선·건조·포장을 거쳐 송례의 씨앗을 기탁</span></p></div>
   </div>
   <div class="card" style="margin-top:12px"><p class="meta">세계로 · 10월 · UN SDGs 청소년 에코 포럼</p><p>위례의 하천과 습지에서 시작한 질문을 들고, 서울여대 기후·환경동아리 대학생들과 국제 환경 의제를 토론했습니다.</p></div>
+</article>
+
+<article class="page L" data-id="g1" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+  <div class="run"><b>A · 지역을 데이터로</b><span>7~10월 · 장지천·창곡천</span></div>
+  <h2 class="h2">측정값에 위치를 붙이면<br>동네가 교과서가 된다</h2>
+  <div class="phs" style="--n:3"><figure class="tall bdg"><img src="assets/g_ph_bioreal_dex.jpg" alt="비오로그 생물 도감 화면" data-zoom><figcaption>비오로그 · 생물 도감</figcaption></figure><figure><img src="assets/g_h2_sg_water_sample.jpg" alt="장지천에서 물을 채취하는 장면" data-zoom><figcaption>하천 물 채취</figcaption></figure><figure><img src="assets/g_h2_sg_soil_tester.jpg" alt="토양 측정기로 흙을 재는 장면" data-zoom><figcaption>토양 측정기</figcaption></figure></div>
+  <div class="stack">
+    <div class="card"><p class="meta">송그린 · 비오로그 생물다양성 GIS</p><div class="gstat"><b>116</b><span>건의 하천 생물 기록</span></div><p>장지천과 창곡천을 걸으며 찍은 사진은 AI가 종 후보를 제안하고, 위치는 GPS로 지도에 쌓였습니다.</p></div>
+    <div class="card"><p class="meta">물새풀팀 · 하천 수질·토질 조사 · 국립생태원 탐구대회 대상</p><div class="gstat"><b>526→834</b><span>µS/cm · 창곡천 전기전도도, 상류→하류</span></div><p>같은 지점에서 수심·탁도·수온·흙을 함께 기록하니, 하류로 갈수록 물이 달라지는 것이 숫자로 보였습니다.</p></div>
+  </div>
+</article>
+
+<article class="page R" data-id="g2" data-chap="A" data-rub="opt3" data-col="lime" style="--accent:#7CE38B">
+  <div class="run"><span>2024 → 2026 · 동네와 학교</span><b>A · 지도</b></div>
+  <h2 class="h2">공기와 초록도<br>지도 위에</h2>
+  <div class="phs" style="--n:2"><figure><img src="assets/g_hi_sensor1.jpg" alt="장지천변에서 센서와 노트북으로 측정하는 장면" data-zoom><figcaption>장지천변 실시간 측정</figcaption></figure><figure><img src="assets/g_h2_sg_stream_view.jpg" alt="장지천 풍경" data-zoom><figcaption>측정 구간 · 장지천</figcaption></figure></div>
+  <div class="stack">
+    <div class="card"><p class="meta">그린트램 STEAM 클럽 · 장지천 대기질 GIS</p><div class="gstat"><b>3년</b><span>같은 지점 미세먼지 측정</span></div><p>지도에서 지점을 짚고 PM2.5·PM10을 넣으면 그 자리에 등급 색이 찍히고, 반 전체 기록이 교사 대시보드에 모입니다.</p></div>
+    <div class="card"><p class="meta">에코쌤즈 · 교사 공동체 · 식물-광합성 지도</p><div class="gstat"><b>199</b><span>건 · 120종, 따로(각자 동네) 또 같이(학교)</span></div>
+      <div class="gbar"><div class="lb"><span>사람이 심은 식물 135</span><span>저절로 자란 식물 59</span></div><div class="tr"><i style="width:69.6%;background:#4FAE62"></i><i style="width:30.4%;background:#F2A65A"></i></div></div>
+      <div class="gbar"><div class="lb"><span>C3 189</span><span>C4 9 · CAM 1</span></div><div class="tr"><i style="width:95%;background:#5FC9B9"></i><i style="width:4.5%;background:#F2A65A"></i><i style="width:.5%;background:#FF7A9A"></i></div></div>
+      <p class="gtip">식물을 찍으면 AI가 종을 찾고, 일사량·PAR로 탄소 고정 잠재량을 계산합니다. 교사가 먼저 동네의 연구자가 되었습니다.</p></div>
+  </div>
 </article>
 
 <article class="page L" data-id="c1" data-chap="A" data-rub="out" data-col="lime" style="--accent:#7CE38B">
