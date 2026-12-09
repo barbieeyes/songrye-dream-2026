@@ -100,6 +100,7 @@ p{margin:0}
 .card .meta{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;color:var(--accent);margin-bottom:6px}
 .card p{color:var(--soft);font-size:14px}
 .stack{display:grid;gap:12px}
+.qnahead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.qnaqr{margin:0;flex:none;text-align:center}.qnaqr img{width:96px;height:96px;border-radius:10px;background:#fff;padding:4px;display:block;cursor:zoom-in}.qnaqr figcaption{font-size:10.5px;color:var(--mute);margin-top:4px}@media (max-width:860px){.qnaqr img{width:84px;height:84px}}
 .dz{display:grid;gap:8px;margin-top:8px}
 .dzi{border:1px solid var(--line);border-radius:12px;padding:9px 12px;background:rgba(255,255,255,.03)}
 .dzn{font-size:12px;color:var(--soft);margin-top:5px;line-height:1.45}
@@ -1117,7 +1118,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 
 <article class="page L" data-id="qna" data-chap="qna" data-col="cyan" style="--accent:var(--cyan)">
   <div class="run"><b>Q &amp; A</b><span>묻고 답하기</span></div>
-  <h2 class="h2">궁금한 점을<br>남겨 주세요</h2>
+  <div class="qnahead"><h2 class="h2">궁금한 점을<br>남겨 주세요</h2><figure class="qnaqr"><img src="assets/qr_qna.png" alt="이 질문 화면으로 바로 가는 QR 코드" data-zoom><figcaption>찍으면 이 화면으로</figcaption></figure></div>
   <p class="lead" style="font-size:14px">운영 방법, 계획서, 프로그램에 대해 물어보세요. 남긴 질문은 오른쪽 게시판에 포스트잇으로 붙습니다.</p>
   <form class="qna-form" id="qnaForm" autocomplete="off">
     <div class="row">
