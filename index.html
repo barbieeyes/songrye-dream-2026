@@ -325,16 +325,25 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 .qna-form label b{color:var(--amber);font-weight:600}
 .qna-form button,.qa-admin button{border:0;background:var(--cyan);color:#03121c;font-weight:700;border-radius:99px;padding:11px 18px;font-size:14px;cursor:pointer}
 .qna-msg{font-size:13px;min-height:18px;color:var(--cyan)}
-.qna-list{display:grid;gap:10px;margin-top:8px;overflow-y:auto;max-height:calc(100% - 110px);padding-right:4px;overscroll-behavior:contain}
-.qa{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.03)}
-.qa .who{font-size:12px;color:var(--mute)}
-.qa .q{font-size:14.5px;margin:4px 0 0;white-space:pre-wrap;word-break:keep-all}
-.qa .a{margin-top:10px;padding:10px 12px;border-left:3px solid var(--amber);background:rgba(255,181,71,.08);border-radius:0 10px 10px 0;font-size:14px;white-space:pre-wrap;word-break:keep-all}
-.qa .a small{display:block;color:var(--amber);font-size:11.5px;margin-bottom:3px;font-weight:600}
-.qa .wait{margin-top:8px;font-size:12px;color:var(--mute)}
+.qna-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 14px;align-content:start;margin-top:10px;overflow-y:auto;max-height:calc(100% - 110px);padding:10px 8px 18px 4px;overscroll-behavior:contain}
+.qna-list>.note{grid-column:1/-1}
+.qa{--r:0deg;position:relative;color:#2a2418;background:var(--pi,#FFE98A);padding:22px 14px 14px;border-radius:2px 2px 14px 2px;box-shadow:0 10px 18px -8px rgba(0,0,0,.55),0 2px 3px rgba(0,0,0,.25),inset 0 -14px 18px -14px rgba(0,0,0,.18);transform:rotate(var(--r));transform-origin:50% 0;transition:transform .25s ease;font-family:inherit}
+.qa:hover{transform:rotate(0deg) scale(1.03);z-index:2}
+.qa::before{content:"";position:absolute;top:-9px;left:50%;width:62px;height:20px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,255,255,.55);box-shadow:0 1px 2px rgba(0,0,0,.15);backdrop-filter:blur(1px)}
+.qa .who{font-size:11.5px;color:rgba(42,36,24,.62);font-weight:600}
+.qa .q{font-size:15px;line-height:1.5;margin:6px 0 0;white-space:pre-wrap;word-break:keep-all;font-weight:600}
+.qa .a{margin-top:10px;padding-top:9px;border-top:1.5px dashed rgba(42,36,24,.3);font-size:13.5px;line-height:1.5;white-space:pre-wrap;word-break:keep-all}
+.qa .a small{display:block;color:#9a4d10;font-size:11px;margin-bottom:3px;font-weight:700}
+.qa .wait{margin-top:10px;font-size:11.5px;color:rgba(42,36,24,.5)}
+.qa.new{animation:stick .7s cubic-bezier(.2,1.4,.4,1) backwards}
+@keyframes stick{0%{opacity:0;transform:translate(-40px,-70px) rotate(calc(var(--r) - 18deg)) scale(1.25)}60%{opacity:1}100%{transform:rotate(var(--r)) scale(1)}}
+@media (prefers-reduced-motion:reduce){.qa.new{animation:none}}
+.qna-list.admin{grid-template-columns:1fr}
+.qna-list.admin .qa{transform:none}
+.qa-admin textarea{color:#fff}
 .qa-admin{display:grid;gap:6px;margin-top:10px}
 .qa-admin .btns{display:flex;gap:6px;flex-wrap:wrap}
-.qa-admin button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.qa-admin button.ghost{background:rgba(0,0,0,.08);border:1px solid rgba(0,0,0,.2);color:#2a2418}
 .qa.hid{opacity:.45}
 .admin-link{background:none;border:0;color:var(--mute);font-size:11.5px;text-decoration:underline;cursor:pointer;padding:0;margin-top:6px}
 
@@ -822,7 +831,7 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 <article class="page L" data-id="qna" data-chap="qna" data-col="cyan" style="--accent:var(--cyan)">
   <div class="run"><b>Q &amp; A</b><span>묻고 답하기</span></div>
   <h2 class="h2">궁금한 점을<br>남겨 주세요</h2>
-  <p class="lead" style="font-size:14px">운영 방법, 계획서, 프로그램에 대해 물어보시면 송례중 과학과 선생님들이 직접 답변을 달아 드립니다.</p>
+  <p class="lead" style="font-size:14px">운영 방법, 계획서, 프로그램에 대해 물어보세요. 남긴 질문은 오른쪽 게시판에 포스트잇으로 붙습니다.</p>
   <form class="qna-form" id="qnaForm" autocomplete="off">
     <div class="row">
       <div><label for="qOrg">소속 <b>필수</b></label><input id="qOrg" maxlength="40" placeholder="예: ○○중학교 / ○○교육지원청" required></div>
@@ -978,18 +987,24 @@ async function rpc(fn,body){const r=await fetch(SB_URL+'/rest/v1/rpc/'+fn,{metho
 let qaCode=null;try{qaCode=sessionStorage.getItem('dream-qna-code')}catch(_){}
 const fmtD=d=>{const x=new Date(d);return (x.getMonth()+1)+'.'+x.getDate()};
 const esc=t=>(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PI=['#FFE98A','#FFC2D1','#BDF0D8','#BFE3FF','#DCCFFF','#FFD3A8'];let qaSeen=null;
 async function loadQna(){const box=$('#qnaList');try{const rows=qaCode?await rpc('dream_qna_admin_list',{p_code:qaCode}):await rpc('dream_qna_list');
-  $('#qnaCount').textContent=rows.length?rows.length+' QUESTIONS':'QUESTIONS';
-  if(!rows.length){box.innerHTML='<p class="note">아직 질문이 없습니다. 첫 질문을 남겨 주세요.</p>';return}
-  box.innerHTML=rows.map(q=>`<div class="qa${q.hidden?' hid':''}" data-qid="${q.id}"><p class="who">${esc(q.org)} · ${esc(q.name)} · ${fmtD(q.created_at)}${q.hidden?' · 숨김':''}</p><p class="q">${esc(q.question)}</p>${q.answer?`<div class="a"><small>송례중 답변 · ${fmtD(q.answered_at)}</small>${esc(q.answer)}</div>`:'<p class="wait">답변을 준비하고 있습니다</p>'}${qaCode?`<div class="qa-admin"><textarea rows="3" placeholder="답변 입력">${esc(q.answer||'')}</textarea><div class="btns"><button data-act="ans">답변 저장</button><button class="ghost" data-act="hide">${q.hidden?'다시 보이기':'숨기기'}</button></div></div>`:''}</div>`).join('')}
+  $('#qnaCount').textContent=rows.length?rows.length+' QUESTIONS':'QUESTIONS';box.classList.toggle('admin',!!qaCode);
+  if(!rows.length){box.innerHTML='<p class="note">아직 질문이 없습니다. 첫 질문을 남겨 주세요.</p>';qaSeen=new Set();return}
+  if(qaCode&&box.contains(document.activeElement)&&document.activeElement.tagName==='TEXTAREA')return;
+  const first=qaSeen===null;let k=0;
+  box.innerHTML=rows.map(q=>{const isNew=first||!qaSeen.has(q.id);const r=((q.id*37)%9-4)*.8;const d=isNew?(first?Math.min(k++,10)*.08:0):0;
+    return `<div class="qa${q.hidden?' hid':''}${isNew&&!RM?' new':''}" data-qid="${q.id}" style="--pi:${PI[q.id%PI.length]};--r:${r}deg;animation-delay:${d}s"><p class="who">${esc(q.org)} · ${esc(q.name)} · ${fmtD(q.created_at)}${q.hidden?' · 숨김':''}</p><p class="q">${esc(q.question)}</p>${q.answer?`<div class="a"><small>송례중 답변 · ${fmtD(q.answered_at)}</small>${esc(q.answer)}</div>`:'<p class="wait">답변을 준비하고 있어요</p>'}${qaCode?`<div class="qa-admin"><textarea rows="3" placeholder="답변 입력">${esc(q.answer||'')}</textarea><div class="btns"><button data-act="ans">답변 저장</button><button class="ghost" data-act="hide">${q.hidden?'다시 보이기':'숨기기'}</button></div></div>`:''}</div>`}).join('');
+  qaSeen=new Set(rows.map(q=>q.id))}
   catch(e){box.innerHTML='<p class="note">'+esc(e.message)+'</p>';if(qaCode&&/관리 코드/.test(e.message)){qaCode=null;try{sessionStorage.removeItem('dream-qna-code')}catch(_){}}}}
+setInterval(()=>{if(!document.hidden&&qaSeen!==null)loadQna()},20000);
 $('#qnaList').addEventListener('click',async e=>{e.stopPropagation();const b=e.target.closest('button[data-act]');if(!b)return;const card=b.closest('.qa'),id=+card.dataset.qid;b.disabled=true;
   try{if(b.dataset.act==='ans')await rpc('dream_qna_answer',{p_code:qaCode,p_id:id,p_answer:card.querySelector('textarea').value});else await rpc('dream_qna_hide',{p_code:qaCode,p_id:id,p_hidden:!card.classList.contains('hid')});await loadQna()}catch(err){alertMsg(err.message)}b.disabled=false});
 function alertMsg(m){$('#qnaMsg').textContent=m}
 $('#qnaForm').addEventListener('submit',async e=>{e.preventDefault();const org=$('#qOrg').value.trim(),name=$('#qName').value.trim(),q=$('#qText').value.trim();
   if(org.length<2)return alertMsg('소속을 2자 이상 적어 주세요');if(name.length<2)return alertMsg('이름을 2자 이상 적어 주세요');if(q.length<5)return alertMsg('질문을 5자 이상 적어 주세요');
   const btn=e.target.querySelector('button');btn.disabled=true;alertMsg('보내는 중…');
-  try{await rpc('dream_qna_ask',{p_org:org,p_name:name,p_question:q});$('#qText').value='';alertMsg('질문이 등록되었습니다. 답변이 달리면 오른쪽에 함께 보입니다.');loadQna()}catch(err){alertMsg(err.message)}btn.disabled=false});
+  try{await rpc('dream_qna_ask',{p_org:org,p_name:name,p_question:q});$('#qText').value='';alertMsg('질문이 게시판에 붙었어요. 답변이 달리면 같은 포스트잇에 보입니다.');await loadQna();if(single)setTimeout(()=>goId('qna2'),700)}catch(err){alertMsg(err.message)}btn.disabled=false});
 $('#qnaForm').addEventListener('click',e=>e.stopPropagation());
 $('#qnaAdmin').addEventListener('click',async e=>{e.stopPropagation();if(qaCode){qaCode=null;try{sessionStorage.removeItem('dream-qna-code')}catch(_){}$('#qnaAdmin').textContent='답변 관리(교사용)';loadQna();return}
   const c=prompt('답변 관리 코드를 입력하세요');if(!c)return;try{await rpc('dream_qna_admin_list',{p_code:c});qaCode=c;try{sessionStorage.setItem('dream-qna-code',c)}catch(_){}$('#qnaAdmin').textContent='관리 모드 끝내기';loadQna()}catch(err){alertMsg(err.message)}});
