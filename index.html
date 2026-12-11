@@ -604,6 +604,11 @@ ul.clean li::before{content:"";position:absolute;left:0;top:.68em;width:5px;heig
 .ggstat span{font-size:12px;color:var(--soft);line-height:1.35}
 .ggapp .evi{display:inline-block;margin-bottom:6px}
 .ggbtn{display:inline-flex;margin-top:9px}
+.gg2r{display:grid;grid-template-columns:1fr 1fr;gap:7px;height:112px;margin-top:8px}
+.gg2r figure,.gga4 figure{margin:0;position:relative;overflow:hidden;border-radius:10px;border:1px solid var(--line);background:#0b1224}
+.gg2r img,.gga4 img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.gg2r figcaption,.gga4 figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:14px 8px 5px;font-size:10.5px;line-height:1.3;color:#fff;background:linear-gradient(transparent,rgba(4,10,22,.85));pointer-events:none;word-break:keep-all}
+.gga4{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:86px;gap:6px;margin-top:22px}
 /* PRESENT MODE: same book, chrome removed, fixed design size scaled to the screen, click-to-zoom spotlight */
 :root{--vh:1vh;--vw:1vw}body.present{--vh:10.8px;--vw:19.2px}
 body.present #book{position:absolute;left:50%;top:50%;margin:calc(var(--ph) / -2) 0 0 calc(var(--pw) * -1)}
@@ -1152,10 +1157,13 @@ body.blank #pmBlank{display:block}
     <div><time>빛공해</time><b>사라지는 별을 묻다</b>밤하늘이 밝아지는 도시의 밤을 과학으로</div>
     <div><time>DAY 1 · 20:30</time><b>Grow &amp; Glow Night</b>금속의 불꽃 반응으로 물든 캠프파이어</div>
   </div>
+  <div class="gg2r">
+    <figure><img src="assets/gg_scope.jpg" alt="붉은 조명 아래 천문대 관측 데크의 망원경들" data-zoom><figcaption>관측 데크 · 별을 기다리는 망원경</figcaption></figure>
+    <figure><img src="assets/gg_startrail.jpg" alt="별의 일주운동 사진을 띄운 천문 수업" data-zoom><figcaption>천문 수업 · 별의 일주운동</figcaption></figure>
+  </div>
   <div class="ggrec"><span class="kicker">캠프 앱에 남긴 밤의 기록</span>
     <div class="ggq">
       <p><i class="ob">관측 사진</i>날이 흐려 별을 맨눈으로 보진 못했지만, 망원경으로 토성을 직접 관측했다.<em>2조</em></p>
-      <p><i class="qu">궁금한 점</i>대기가 흔들려서 별이 깜빡이는 거라면, 행성은 왜 깜빡이지 않을까?<em>2조</em></p>
       <p><i class="fe">느낀 점</i>금속의 화학 반응으로 불꽃 색이 바뀐다는 걸 이용해 아름다운 캠프파이어를 즐겼다.<em>2조</em></p>
     </div>
   </div>
@@ -1166,7 +1174,7 @@ body.blank #pmBlank{display:block}
   <h2 class="h2">낮에는<br>땅과 생명을 읽다</h2>
   <p class="xorg"><b>담장 밖 교실</b><span>제천 별새꽃돌과학관</span></p>
   <p class="lead" style="font-size:14px">편광현미경으로 광물의 빛을 보고, 자외선 아래 빛나는 형광 광물과 화석을 만났습니다. 빗속에도 쌍안경을 들고 새를 찾고, 가을 꽃잎을 눌러 압화로 남겼습니다.</p>
-  <figure class="ggwide"><img src="assets/gg_microscope.jpg" alt="편광현미경으로 광물과 암석을 관찰하는 학생들" data-zoom><figcaption>광물·암석 탐험 · 편광현미경 관찰</figcaption></figure>
+  <figure class="ggwide"><img src="assets/gg_stones.jpg" alt="편광현미경 앞에서 암석을 손에 들고 살펴보는 학생들" data-zoom><figcaption>광물·암석 탐험 · 손에 들고, 현미경으로 보고</figcaption></figure>
   <div class="gg4">
     <figure><img src="assets/gg_uv.jpg" alt="자외선 아래에서 빛나는 형광 광물" data-zoom><figcaption>자외선에 빛나는 광물</figcaption></figure>
     <figure><img src="assets/gg_ammonite.jpg" alt="암모나이트 화석" data-zoom><figcaption>암모나이트 화석</figcaption></figure>
@@ -1183,10 +1191,11 @@ body.blank #pmBlank{display:block}
       </div>
     </div>
     <div>
-      <div class="ggstat"><b>277</b><span>1박 2일 동안<br>캠프 앱에 올라온 탐구 기록</span></div>
-      <div class="ggq">
-        <p><i class="qu">궁금한 점</i>자외선을 비추면 광물마다 다른 색으로 빛나는 원리가 궁금하다.<em>4조</em></p>
-        <p><i class="qu">궁금한 점</i>청어 화석 속 생물이 청어라는 건 어떻게 판단하는 걸까?<em>2조</em></p>
+      <div class="gga4">
+        <figure><img src="assets/gg_quartz.jpg" alt="편광현미경 옆에서 석영 결정을 들어 보는 학생" data-zoom><figcaption>석영 결정 관찰</figcaption></figure>
+        <figure><img src="assets/gg_pyrite2.jpg" alt="황철석을 손바닥에 올려 살펴보는 학생" data-zoom><figcaption>손바닥 위 황철석</figcaption></figure>
+        <figure><img src="assets/gg_tweezer.jpg" alt="핀셋으로 압화를 키캡에 올리는 학생들" data-zoom><figcaption>핀셋으로 압화 올리기</figcaption></figure>
+        <figure><img src="assets/gg_phoneshot.jpg" alt="완성한 압화 키캡을 휴대폰으로 찍어 앱에 기록하는 학생" data-zoom><figcaption>결과물을 찍어 앱에 기록</figcaption></figure>
       </div>
       <a class="extbtn sm ggbtn" href="https://growglow-camp.vercel.app/" target="_blank" rel="noopener">Grow &amp; Glow 캠프 앱 열기 ↗</a>
     </div>
